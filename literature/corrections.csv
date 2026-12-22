@@ -1,0 +1,230 @@
+dataset,pmid,field,old,new,reason,round
+ham10000,39221858,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+ham10000,36034768,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+kermany_pneumonia,35909473,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+kermany_pneumonia,33520674,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+brain_tumour_mri,36035291,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+covid_radiography,36045956,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+covid_radiography,33520674,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+aptos_retinopathy,40588035,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+aptos_retinopathy,37766903,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+aptos_retinopathy,37588156,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+aptos_retinopathy,37510123,exclude,,yes,retracted or withdrawn paper (PubMed status),1
+brain_tumour_mri,41439240,uses_dataset,yes,no,images come from BraTS 2023,1
+brain_tumour_mri,33791225,uses_dataset,yes,no,hospital cohort of glioma and encephalitis patients,1
+alzheimer_mri,29578038,uses_dataset,yes,no,"ADNI data from an international challenge, not the four-class Kaggle set",1
+alzheimer_mri,29287745,uses_dataset,yes,no,"ADNI data from an international challenge, not the four-class Kaggle set",1
+covid_radiography,39058469,uses_dataset,yes,no,"lung CT, not the chest X-ray set",1
+covid_radiography,34764553,uses_dataset,yes,no,"a different Kaggle set of 6,432 chest X-rays",1
+covid_radiography,34608379,uses_dataset,yes,no,SARS-CoV-2 CT set and SIRM images,1
+kermany_pneumonia,34829319,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,34723208,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,34507159,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,39728225,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,34394338,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+covid_radiography,34812381,uses_dataset,yes,no,"accuracy is on the paediatric pneumonia set, counted there",1
+ham10000,42694087,test_accuracy_pct,95.68,,"segmentation (pixel) accuracy, not classification accuracy",1
+ham10000,41436610,test_accuracy_pct,98.3,,"segmentation (pixel) accuracy, not classification accuracy",1
+ham10000,41162506,test_accuracy_pct,97.08,,"segmentation (pixel) accuracy, not classification accuracy",1
+ham10000,40740955,test_accuracy_pct,85.39,,"segmentation (pixel) accuracy, not classification accuracy",1
+ham10000,36805279,test_accuracy_pct,99.12,,"segmentation (pixel) accuracy, not classification accuracy",1
+ham10000,36385676,test_accuracy_pct,98.23,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,42939075,test_accuracy_pct,99.94,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,42660973,test_accuracy_pct,99.9,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,40505287,test_accuracy_pct,98.45,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,40121246,test_accuracy_pct,99.79,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,38684578,test_accuracy_pct,99.4,,"segmentation (pixel) accuracy, not classification accuracy",1
+brain_tumour_mri,37338739,test_accuracy_pct,99.78,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,42623722,test_accuracy_pct,99.0,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,40374986,test_accuracy_pct,98.4,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,40310342,test_accuracy_pct,96.84,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,39004046,test_accuracy_pct,93.92,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,38776830,test_accuracy_pct,97.23,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,38424276,test_accuracy_pct,97.09,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,38052553,test_accuracy_pct,93.73,,"segmentation (pixel) accuracy, not classification accuracy",1
+busi_ultrasound,34014987,test_accuracy_pct,95.45,,"segmentation (pixel) accuracy, not classification accuracy",1
+alzheimer_mri,39220822,test_accuracy_pct,80.0,,validation accuracy; no test accuracy is given,1
+ham10000,35461690,test_accuracy_pct,82.0,,"balanced accuracy, not accuracy",1
+ham10000,34456459,test_accuracy_pct,77.0,,"balanced accuracy, not accuracy",1
+busi_ultrasound,38840240,test_accuracy_pct,87.6,,"balanced accuracy, not accuracy",1
+aptos_retinopathy,41492535,test_accuracy_pct,80.96,,"balanced accuracy, not accuracy",1
+kermany_pneumonia,41327768,test_accuracy_pct,99.9,,only per-class accuracies are given,1
+covid_radiography,41327768,test_accuracy_pct,99.9,,only per-class accuracies are given,1
+kermany_pneumonia,39613790,test_accuracy_pct,97.86,,only per-class accuracies are given,1
+covid_radiography,39613790,test_accuracy_pct,97.86,,only per-class accuracies are given,1
+brain_tumour_mri,36622465,test_accuracy_pct,92.1,,value is on BRATS,1
+ham10000,38201399,test_accuracy_pct,93.18,,value is on another ISIC set,1
+covid_radiography,37754941,test_accuracy_pct,90.6,,"value is on a different set of 6,432 X-rays",1
+covid_radiography,36819118,test_accuracy_pct,98.67,,value is on a GitHub X-ray set,1
+covid_radiography,34502702,test_accuracy_pct,96.49,,value is on a separate local test set,1
+brain_tumour_mri,43028495,test_accuracy_pct,99.89,99.51,99.89 is on the Mendeley set; 99.51 on the Kaggle set,1
+brain_tumour_mri,42494969,test_accuracy_pct,99.4,100,up to 100% on the Figshare set,1
+alzheimer_mri,43219229,test_accuracy_pct,99.72,95,99.72 is on OASIS-1; 94-95% on the Kaggle set,1
+alzheimer_mri,42947994,test_accuracy_pct,94.5,61.6,94.5 is on OASIS; 61.6% on the Kaggle set,1
+aptos_retinopathy,43020978,test_accuracy_pct,81.0,96.8,81.0 is on clinic images; up to 96.80% on APTOS,1
+brain_tumour_mri,35408340,test_accuracy_pct,99.2,99.56,higher accuracy stated for tumour detection,1
+busi_ultrasound,39851348,test_accuracy_pct,86.87,96.35,higher accuracy stated with added training images,1
+aptos_retinopathy,43214148,test_accuracy_pct,94.2,97.2,higher accuracy stated for two classes,1
+covid_radiography,34394338,test_accuracy_pct,97.8,100,'full accuracy' stated for two classes,1
+ham10000,40075789,test_accuracy_pct,,99.31,accuracy stated in the abstract but missed,1
+ham10000,40033075,test_accuracy_pct,,98.38,accuracy stated in the abstract but missed,1
+kermany_pneumonia,32604701,test_accuracy_pct,,96.6,accuracy stated in the abstract but missed,1
+brain_tumour_mri,41068102,test_accuracy_pct,,99.84,accuracy stated in the abstract but missed,1
+brain_tumour_mri,40934072,test_accuracy_pct,,99,accuracy stated in the abstract but missed ('over 99%'),1
+brain_tumour_mri,39202202,test_accuracy_pct,,97,accuracy stated in the abstract but missed,1
+brain_tumour_mri,36950474,test_accuracy_pct,,97,accuracy stated in the abstract but missed ('over 97%'),1
+alzheimer_mri,36387304,test_accuracy_pct,,94.92,accuracy stated in the abstract but missed,1
+alzheimer_mri,36010183,test_accuracy_pct,,91.75,accuracy stated in the abstract but missed,1
+busi_ultrasound,43174420,test_accuracy_pct,,82.68,accuracy stated in the abstract but missed,1
+aptos_retinopathy,41704302,test_accuracy_pct,,98,accuracy stated in the abstract but missed ('above 98%'),1
+aptos_retinopathy,34488028,test_accuracy_pct,,84,accuracy stated in the abstract but missed,1
+ham10000,33919583,test_accuracy_pct,,85,accuracy stated in the abstract but missed ('more than 85%'),1
+brain_tumour_mri,42209605,test_accuracy_pct,,98.4,"accuracy stated in the abstract but missed (Figshare, after fine-tuning)",1
+ham10000,41942573,test_accuracy_pct,,98,accuracy stated in the abstract but missed ('exceeding 98%'),1
+ham10000,40130244,test_accuracy_pct,,98,accuracy stated in the abstract but missed ('over 98%'),1
+ham10000,40056037,test_accuracy_pct,,98.89,accuracy stated in the abstract but missed,1
+aptos_retinopathy,42277173,test_accuracy_pct,,96.68,accuracy stated in the abstract but missed,1
+aptos_retinopathy,42156815,test_accuracy_pct,,99.12,accuracy stated in the abstract but missed,1
+aptos_retinopathy,41973762,test_accuracy_pct,,91.2,accuracy stated in the abstract but missed,1
+aptos_retinopathy,41168219,test_accuracy_pct,,98.37,accuracy stated in the abstract but missed,1
+ham10000,42933066,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,39891245,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,39888306,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,39436477,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,39354294,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,38535056,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,37568894,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,37322306,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,37046840,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,36766490,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,39682662,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,38812845,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,38812845,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,37568925,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,37568925,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,35493416,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,34365278,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,34365278,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,34229144,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,34229144,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,33809665,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,33809665,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+kermany_pneumonia,40599379,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,40599379,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,34103766,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,33589854,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,33564340,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,41967037,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,41807104,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,41750714,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,42058733,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,37519206,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+busi_ultrasound,39851348,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+busi_ultrasound,38083151,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+busi_ultrasound,37509938,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+lc25000_histology,38587946,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,43214148,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,43160913,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42882265,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42793843,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42507684,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42386883,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,40048106,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,39779778,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,39610484,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,36274090,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+covid_radiography,34394338,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,41942573,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,40130244,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+ham10000,40056037,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42277173,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,42156815,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,41973762,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+aptos_retinopathy,41168219,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",1
+brain_tumour_mri,40817362,pooled,,yes,the abstract does not name the dataset clearly,1
+covid_radiography,36208598,pooled,,yes,the abstract does not name the dataset clearly,1
+ham10000,41681756,external_test,no,yes,abstract reports testing on another dataset,1
+ham10000,41449289,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,43028495,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,42511950,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,41079359,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,40543279,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,39337926,external_test,no,yes,abstract reports testing on another dataset,1
+brain_tumour_mri,36236674,external_test,no,yes,abstract reports testing on another dataset,1
+covid_radiography,34659742,external_test,no,yes,abstract reports testing on another dataset,1
+lc25000_histology,42426160,external_test,no,yes,abstract reports testing on another dataset,1
+aptos_retinopathy,42718854,external_test,no,yes,abstract reports testing on another dataset,1
+aptos_retinopathy,41961568,external_test,no,yes,abstract reports testing on another dataset,1
+aptos_retinopathy,39526031,external_test,no,yes,abstract reports testing on another dataset,1
+ham10000,42756160,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+ham10000,41865087,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+ham10000,39979375,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+brain_tumour_mri,43023424,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+brain_tumour_mri,42546738,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+alzheimer_mri,40846816,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+covid_radiography,34394338,external_test,yes,no,"separate training per dataset, or no separate external test set",1
+malaria_cells,41120358,split_level,patient-or-lesion,not stated,the abstract does not state a patient-level split,1
+alzheimer_mri,43219229,split_level,image,patient-or-lesion,a subject-level evaluation is reported,1
+busi_ultrasound,34014987,uses_dataset,yes,no,a separate set of 400 breast ultrasound images,1
+kermany_pneumonia,35782269,uses_dataset,yes,no,trained on RICORD-1c and RSNA data,1
+kermany_pneumonia,32835077,uses_dataset,yes,no,NIH ChestX-ray14 data,1
+covid_radiography,32835077,uses_dataset,yes,no,NIH ChestX-ray14 data,1
+covid_radiography,36649367,uses_dataset,yes,no,SIIM-FISABIO-RSNA competition data,1
+kermany_pneumonia,33526961,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,33438548,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,33788696,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,39613790,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,34703103,uses_dataset,yes,no,"data are the COVID-19 Radiography Database, counted there",1
+kermany_pneumonia,40674439,uses_dataset,yes,no,"a different Kaggle set of 8,402 chest X-rays",1
+covid_radiography,34090971,uses_dataset,yes,no,the authors' own COVID-19 X-ray set,1
+alzheimer_mri,42630294,uses_dataset,yes,no,segmentation of an unnamed brain MRI set,1
+alzheimer_mri,40506899,uses_dataset,yes,no,"biomarker data, not the MRI set",1
+alzheimer_mri,40365577,uses_dataset,yes,no,"an 80,000-image OASIS set, not the four-class Kaggle set",1
+malaria_cells,41550292,uses_dataset,yes,no,"blood donors in Ghana, not the malaria cell set",1
+alzheimer_mri,34507154,test_accuracy_pct,99.62,99.64,higher accuracy stated on the Kaggle set for two classes,1
+kermany_pneumonia,39184667,test_accuracy_pct,98.34,,images were used for training and validation only,1
+kermany_pneumonia,36249091,pooled,,yes,the abstract does not name the dataset clearly,1
+kermany_pneumonia,35221779,pooled,,yes,the abstract does not name the dataset clearly,1
+kermany_pneumonia,34127892,pooled,,yes,the abstract does not name the dataset clearly,1
+covid_radiography,34703103,pooled,,yes,the abstract does not name the dataset clearly,1
+brain_tumour_mri,41038951,uses_dataset,yes,no,"lower-grade glioma segmentation set, not one of the four classification sets",2
+brain_tumour_mri,40446546,uses_dataset,yes,no,"lower-grade glioma segmentation set, not one of the four classification sets",2
+brain_tumour_mri,37765873,uses_dataset,yes,no,"BraTS data, not one of the four classification sets",2
+brain_tumour_mri,32163817,uses_dataset,yes,no,"BraTS data, not one of the four classification sets",2
+brain_tumour_mri,42741587,uses_dataset,yes,no,"other Kaggle tumour detection or segmentation sets, not one of the four classification sets",2
+brain_tumour_mri,41691746,uses_dataset,yes,no,"other Kaggle tumour detection or segmentation sets, not one of the four classification sets",2
+brain_tumour_mri,41140692,uses_dataset,yes,no,"other Kaggle tumour detection or segmentation sets, not one of the four classification sets",2
+brain_tumour_mri,39840016,uses_dataset,yes,no,"other Kaggle tumour detection or segmentation sets, not one of the four classification sets",2
+brain_tumour_mri,42740867,uses_dataset,yes,no,a different Kaggle set with 14 or more tumour types,2
+brain_tumour_mri,41933058,uses_dataset,yes,no,a different Kaggle set with 14 or more tumour types,2
+brain_tumour_mri,40057634,uses_dataset,yes,no,a different Kaggle set with 14 or more tumour types,2
+brain_tumour_mri,43163043,uses_dataset,yes,no,a different small Kaggle set of tumour and no-tumour images,2
+brain_tumour_mri,37817066,uses_dataset,yes,no,a different small Kaggle set of tumour and no-tumour images,2
+brain_tumour_mri,42630294,uses_dataset,yes,no,segmentation of an unnamed brain MRI set,2
+covid_radiography,39443548,uses_dataset,yes,no,COVIDx CXR-3 and a CT set,2
+brain_tumour_mri,41955752,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,41801916,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,40866773,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,40436232,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,40141673,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,39354009,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,39202202,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,38534540,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,38077569,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,37378946,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,37018527,pooled,,yes,the abstract does not name the dataset clearly,2
+brain_tumour_mri,36836415,pooled,,yes,the abstract does not name the dataset clearly,2
+kermany_pneumonia,38291130,pooled,,yes,the abstract does not name the dataset clearly,2
+kermany_pneumonia,37270553,pooled,,yes,the abstract does not name the dataset clearly,2
+kermany_pneumonia,34658656,pooled,,yes,the abstract does not name the dataset clearly,2
+covid_radiography,36811125,pooled,,yes,the abstract does not name the dataset clearly,2
+covid_radiography,36441101,test_accuracy_pct,,95.4,accuracy stated in the abstract but missed,2
+covid_radiography,36441101,pooled,,yes,the abstract does not name the dataset clearly,2
+ham10000,40969169,pooled,,yes,"accuracy is on several datasets together, or the abstract does not say which",2
+brain_tumour_mri,34234822,pooled,,yes,average accuracy over six other datasets,2
+covid_radiography,33589854,test_accuracy_pct,97.9,97.4,97.9 is on an independent cohort; 97.4 is the cross-validated value,2
+ham10000,41023017,external_test,no,yes,abstract reports testing on another dataset,2
+brain_tumour_mri,39449697,external_test,no,yes,abstract reports testing on another dataset,2
+brain_tumour_mri,34234822,external_test,no,yes,abstract reports testing on another dataset,2
+busi_ultrasound,42433510,external_test,no,yes,abstract reports testing on another dataset,2
+aptos_retinopathy,42656658,external_test,no,yes,abstract reports testing on another dataset,2

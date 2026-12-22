@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these splits, lists or the checker, please cite the paper below."
+title: "Clean splits and a leakage checker for ten public medical imaging datasets"
+type: dataset
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: "Chirra"
+    given-names: "Lokesh Reddy"
+    orcid: "https://orcid.org/0009-0000-7633-761X"
+    affiliation: "Independent Researcher, Peachtree City, Georgia, USA"
+  - family-names: "Maddika"
+    given-names: "Srikanth Reddy"
+    orcid: "https://orcid.org/0009-0009-1904-762X"
+    affiliation: "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
+repository-code: "https://github.com/lokeshreddychirra/medical-imaging-leakage-audit"
+version: "1.0.0"
+date-released: "2026-12-22"
+preferred-citation:
+  type: article
+  title: "The 99% problem: leaked test images, disputed labels and unchecked public models in ten medical imaging datasets"
+  authors:
+    - family-names: "Chirra"
+      given-names: "Lokesh Reddy"
+      orcid: "https://orcid.org/0009-0000-7633-761X"
+      affiliation: "Independent Researcher, Peachtree City, Georgia, USA"
+    - family-names: "Maddika"
+      given-names: "Srikanth Reddy"
+      orcid: "https://orcid.org/0009-0009-1904-762X"
+      affiliation: "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
+  year: 2026
+  notes: "Manuscript in preparation"

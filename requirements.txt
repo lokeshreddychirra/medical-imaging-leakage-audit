@@ -1,0 +1,20 @@
+# Tested with Python 3.12 on Windows 11 (CPU only). All installed from PyPI.
+# The checker needs only numpy, pillow and ImageHash (torch and timm for --embed).
+numpy==2.5.5
+pillow==13.0.0
+ImageHash==5.0.3
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+h5py==3.16.0
+pyarrow==26.0.1
+requests==2.34.2
+torch==2.15.0
+torchvision==0.29.2
+timm==1.0.32
+transformers==5.27.1
+kaggle==2.2.6
+huggingface_hub==2.8.0
+openpyxl==3.1.5
+PyYAML==6.0.5

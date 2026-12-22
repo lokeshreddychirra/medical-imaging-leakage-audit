@@ -1,0 +1,849 @@
+dataset,pmid,doi,year,journal,test_accuracy_pct,split_level,external_test,accuracy_pooled_or_dataset_not_named
+alzheimer_mri,34507154,10.1016/j.compbiomed.2021.104828,2021,Computers in biology and medicine,99.64,not stated,no,0
+alzheimer_mri,35693338,10.3389/fnagi.2022.916020,2022,Frontiers in aging neuroscience,,not stated,no,0
+alzheimer_mri,36010183,10.3390/diagnostics12081833,2022,"Diagnostics (Basel, Switzerland)",91.75,not stated,no,0
+alzheimer_mri,36177618,10.2174/1573405618666220929092341,2023,Current medical imaging,95.66,not stated,no,0
+alzheimer_mri,36296677,10.3390/molecules27207085,2022,"Molecules (Basel, Switzerland)",,not stated,no,0
+alzheimer_mri,36387304,10.3389/fncom.2022.1000435,2022,Frontiers in computational neuroscience,94.92,not stated,no,0
+alzheimer_mri,36619218,10.1007/s13369-022-07538-2,2023,Arabian journal for science and engineering,,not stated,no,0
+alzheimer_mri,37046434,10.3390/diagnostics13071216,2023,"Diagnostics (Basel, Switzerland)",99.22,not stated,no,0
+alzheimer_mri,37120169,10.1016/j.medengphy.2023.103971,2023,Medical engineering & physics,100.0,not stated,no,0
+alzheimer_mri,37627835,10.3390/bioengineering10080950,2023,"Bioengineering (Basel, Switzerland)",98.62,not stated,no,0
+alzheimer_mri,37893836,10.3390/healthcare11202763,2023,"Healthcare (Basel, Switzerland)",99.06,not stated,no,0
+alzheimer_mri,38077566,10.7717/peerj-cs.1599,2023,PeerJ. Computer science,98.2,not stated,no,0
+alzheimer_mri,38116762,10.1080/07391102.2023.2294381,2025,Journal of biomolecular structure & dynamics,99.31,not stated,no,0
+alzheimer_mri,38755275,10.1038/s41598-024-61915-5,2024,Scientific reports,,not stated,no,0
+alzheimer_mri,38874032,10.2174/0115734056305633240603061644,2024,Current medical imaging,96.18,not stated,no,0
+alzheimer_mri,39044523,10.14283/jpad.2024.66,2024,The journal of prevention of Alzheimer's disease,,not stated,no,0
+alzheimer_mri,39220822,10.1155/2024/6111483,2024,Parkinson's disease,,not stated,no,0
+alzheimer_mri,39367861,10.1080/0954898X.2024.2406946,2025,"Network (Bristol, England)",99.68,not stated,no,0
+alzheimer_mri,39962097,10.1038/s41598-025-85703-x,2025,Scientific reports,99.22,not stated,no,0
+alzheimer_mri,40185767,10.1038/s41598-025-86635-2,2025,Scientific reports,99.4,not stated,no,0
+alzheimer_mri,40425715,10.1038/s41598-025-03010-x,2025,Scientific reports,95.4,not stated,no,0
+alzheimer_mri,40659854,10.1038/s41598-025-11743-y,2025,Scientific reports,99.06,image,no,0
+alzheimer_mri,40846816,10.1007/s12539-025-00764-w,2026,"Interdisciplinary sciences, computational life sciences",98.9,not stated,no,0
+alzheimer_mri,41068276,10.1038/s41598-025-19395-8,2025,Scientific reports,97.77,not stated,no,0
+alzheimer_mri,41153232,10.3390/diagnostics15202559,2025,"Diagnostics (Basel, Switzerland)",99.47,not stated,no,0
+alzheimer_mri,41408128,10.1038/s41598-025-28243-8,2025,Scientific reports,,not stated,yes,0
+alzheimer_mri,41936289,10.1016/j.compbiomed.2026.111647,2026,Computers in biology and medicine,99.4,not stated,no,0
+alzheimer_mri,42947994,10.3389/frai.2026.1903281,2026,Frontiers in artificial intelligence,61.6,patient-or-lesion,yes,0
+alzheimer_mri,43022197,10.3389/fncom.2026.1972923,2026,Frontiers in computational neuroscience,98.42,not stated,no,0
+alzheimer_mri,43219229,10.2174/0115734056529381261212113855,2026,Current medical imaging,95.0,patient-or-lesion,yes,0
+aptos_retinopathy,32210500,10.5455/aim.2019.27.327-332,2019,Acta informatica medica : AIM : journal of the Society for Medical Informatics of Bosnia & Herzegovina : casopis Drustva za medicinsku informatiku BiH,97.9,not stated,no,0
+aptos_retinopathy,33018388,10.1109/EMBC44109.2020.9175664,2020,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,,not stated,no,0
+aptos_retinopathy,33897905,10.1007/s11760-021-01904-7,2021,"Signal, image and video processing",,not stated,yes,0
+aptos_retinopathy,34073541,10.3390/s21113704,2021,"Sensors (Basel, Switzerland)",84.1,not stated,no,0
+aptos_retinopathy,34450729,10.3390/s21165283,2021,"Sensors (Basel, Switzerland)",97.93,not stated,yes,0
+aptos_retinopathy,34488028,10.1016/j.compbiomed.2021.104795,2021,Computers in biology and medicine,84.0,not stated,no,0
+aptos_retinopathy,35233182,10.1007/s11042-022-12103-y,2022,Multimedia tools and applications,,not stated,no,0
+aptos_retinopathy,35349799,10.1016/j.compbiomed.2022.105424,2022,Computers in biology and medicine,,not stated,no,0
+aptos_retinopathy,35388319,10.1155/2022/4246239,2022,Journal of healthcare engineering,,not stated,no,0
+aptos_retinopathy,35569335,10.1016/j.compbiomed.2022.105602,2022,Computers in biology and medicine,98.36,not stated,no,0
+aptos_retinopathy,35845987,10.3389/fphys.2022.918929,2022,Frontiers in physiology,,not stated,no,0
+aptos_retinopathy,35979449,10.3389/fpubh.2022.925901,2022,Frontiers in public health,99.47,not stated,no,0
+aptos_retinopathy,36010325,10.3390/diagnostics12081975,2022,"Diagnostics (Basel, Switzerland)",87.43,not stated,no,0
+aptos_retinopathy,36274090,10.1007/s11517-022-02688-9,2022,Medical & biological engineering & computing,98.6,not stated,no,1
+aptos_retinopathy,36425113,10.3389/fmed.2022.1050436,2022,Frontiers in medicine,,not stated,yes,0
+aptos_retinopathy,36516580,10.1016/j.compbiomed.2022.106408,2023,Computers in biology and medicine,86.12,not stated,no,0
+aptos_retinopathy,36805216,10.1016/j.compbiomed.2023.106631,2023,Computers in biology and medicine,92.08,not stated,no,0
+aptos_retinopathy,36832262,10.3390/diagnostics13040774,2023,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+aptos_retinopathy,36973632,10.1007/s10278-023-00813-0,2023,Journal of digital imaging,86.54,not stated,no,0
+aptos_retinopathy,36981520,10.3390/healthcare11060863,2023,"Healthcare (Basel, Switzerland)",98.7,not stated,no,0
+aptos_retinopathy,37420891,10.3390/s23125726,2023,"Sensors (Basel, Switzerland)",97.3,not stated,no,0
+aptos_retinopathy,37449186,10.1016/j.heliyon.2023.e17217,2023,Heliyon,,not stated,no,0
+aptos_retinopathy,37525827,10.1007/978-3-031-19803-8_39,2022,Computer vision - ECCV ... : ... European Conference on Computer Vision : proceedings. European Conference on Computer Vision,,not stated,no,0
+aptos_retinopathy,37568969,10.3390/diagnostics13152606,2023,"Diagnostics (Basel, Switzerland)",98.32,not stated,no,0
+aptos_retinopathy,37835861,10.3390/diagnostics13193120,2023,"Diagnostics (Basel, Switzerland)",98.0,not stated,no,0
+aptos_retinopathy,38032322,10.1167/tvst.12.11.38,2023,Translational vision science & technology,,not stated,yes,0
+aptos_retinopathy,38131541,10.4103/IJO.IJO_1163_23,2024,Indian journal of ophthalmology,97.0,not stated,no,0
+aptos_retinopathy,38223039,10.21037/qims-23-567,2024,Quantitative imaging in medicine and surgery,89.6,not stated,no,0
+aptos_retinopathy,38239623,10.3389/fmed.2023.1293019,2023,Frontiers in medicine,97.0,not stated,no,0
+aptos_retinopathy,38271723,10.1088/1361-6560/ad22a1,2024,Physics in medicine and biology,,not stated,no,0
+aptos_retinopathy,38277925,10.1016/j.compbiomed.2024.107993,2024,Computers in biology and medicine,,not stated,no,0
+aptos_retinopathy,38321416,10.1186/s12911-024-02446-x,2024,BMC medical informatics and decision making,,not stated,no,0
+aptos_retinopathy,38373067,10.1080/07391102.2024.2314269,2025,Journal of biomolecular structure & dynamics,,not stated,no,0
+aptos_retinopathy,38385547,10.4149/BLL_2024_24,2024,Bratislavske lekarske listy,98.8,not stated,no,0
+aptos_retinopathy,38461342,10.1038/s41598-024-56389-4,2024,Scientific reports,,not stated,no,0
+aptos_retinopathy,38684593,10.1007/s11517-024-03105-z,2024,Medical & biological engineering & computing,,not stated,yes,0
+aptos_retinopathy,38701591,10.1016/j.compbiomed.2024.108523,2024,Computers in biology and medicine,88.18,not stated,no,0
+aptos_retinopathy,39297809,10.1167/tvst.13.9.22,2024,Translational vision science & technology,86.06,not stated,yes,0
+aptos_retinopathy,39348249,10.1109/JBHI.2024.3471807,2025,IEEE journal of biomedical and health informatics,,not stated,no,0
+aptos_retinopathy,39526031,10.1016/j.mex.2024.103018,2024,MethodsX,99.83,not stated,yes,0
+aptos_retinopathy,39610484,10.1007/s40200-024-01497-1,2024,Journal of diabetes and metabolic disorders,97.33,not stated,no,1
+aptos_retinopathy,39779778,10.1038/s41598-024-84478-x,2025,Scientific reports,97.68,not stated,no,1
+aptos_retinopathy,39882466,10.1016/j.heliyon.2025.e41802,2025,Heliyon,94.7,not stated,no,0
+aptos_retinopathy,39981059,10.1016/j.mex.2025.103185,2025,MethodsX,94.11,not stated,no,0
+aptos_retinopathy,40048106,10.1007/s11517-025-03307-z,2025,Medical & biological engineering & computing,98.8,not stated,no,1
+aptos_retinopathy,40089972,10.1002/mp.17753,2025,Medical physics,,not stated,no,0
+aptos_retinopathy,40154203,10.1016/j.compbiomed.2025.110054,2025,Computers in biology and medicine,99.23,not stated,no,0
+aptos_retinopathy,40241910,10.3389/fmed.2025.1551315,2025,Frontiers in medicine,99.06,not stated,no,0
+aptos_retinopathy,40259941,10.31661/jbpe.v0i0.2408-1811,2025,Journal of biomedical physics & engineering,94.28,not stated,yes,0
+aptos_retinopathy,40269112,10.1038/s41598-025-99228-w,2025,Scientific reports,,not stated,no,0
+aptos_retinopathy,40415584,10.1111/jep.70126,2025,Journal of evaluation in clinical practice,99.15,not stated,no,0
+aptos_retinopathy,40436513,10.1016/j.medengphy.2025.104350,2025,Medical engineering & physics,88.44,not stated,no,0
+aptos_retinopathy,40463488,10.1117/1.JMI.12.3.034504,2025,"Journal of medical imaging (Bellingham, Wash.)",,not stated,no,0
+aptos_retinopathy,40563040,10.1007/s10278-025-01575-7,2026,Journal of imaging informatics in medicine,98.7,not stated,no,0
+aptos_retinopathy,40564165,10.3390/biomedicines13061446,2025,Biomedicines,,not stated,no,0
+aptos_retinopathy,40596233,10.1038/s41598-025-07561-x,2025,Scientific reports,93.8,not stated,no,0
+aptos_retinopathy,40670454,10.1038/s41598-025-07050-1,2025,Scientific reports,,not stated,no,0
+aptos_retinopathy,40706624,10.1088/2057-1976/adf3b5,2025,Biomedical physics & engineering express,81.17,not stated,no,0
+aptos_retinopathy,40775922,10.3233/SHTI250904,2025,Studies in health technology and informatics,97.78,not stated,no,0
+aptos_retinopathy,40841568,10.1038/s41598-025-14944-7,2025,Scientific reports,99.09,not stated,no,0
+aptos_retinopathy,40890231,10.1038/s41598-025-17158-z,2025,Scientific reports,,not stated,no,0
+aptos_retinopathy,40973913,10.1007/s10278-025-01676-3,2026,Journal of imaging informatics in medicine,,not stated,no,0
+aptos_retinopathy,41151189,10.1016/j.compmedimag.2025.102655,2025,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,84.45,not stated,yes,0
+aptos_retinopathy,41153291,10.3390/diagnostics15202619,2025,"Diagnostics (Basel, Switzerland)",,not stated,yes,0
+aptos_retinopathy,41168219,10.1038/s41598-025-21337-3,2025,Scientific reports,98.37,not stated,no,1
+aptos_retinopathy,41350373,10.1038/s41598-025-30893-7,2025,Scientific reports,98.38,not stated,no,0
+aptos_retinopathy,41429947,10.1007/s10278-025-01791-1,2026,Journal of imaging informatics in medicine,,not stated,no,0
+aptos_retinopathy,41492535,10.1016/j.mex.2025.103605,2025,MethodsX,,not stated,no,0
+aptos_retinopathy,41704302,10.3389/frai.2025.1731633,2025,Frontiers in artificial intelligence,98.0,not stated,no,0
+aptos_retinopathy,41803521,10.1007/s10278-026-01893-4,2026,Journal of imaging informatics in medicine,98.5,not stated,no,0
+aptos_retinopathy,41814043,10.1007/s40123-026-01353-w,2026,Ophthalmology and therapy,,not stated,yes,0
+aptos_retinopathy,41822901,10.3389/fmed.2026.1732109,2026,Frontiers in medicine,96.12,not stated,no,0
+aptos_retinopathy,41961568,10.1109/JBHI.2026.3682783,2026,IEEE journal of biomedical and health informatics,87.2,not stated,yes,0
+aptos_retinopathy,41973762,10.3791/69901,2026,Journal of visualized experiments : JoVE,91.2,not stated,no,1
+aptos_retinopathy,42072168,10.3390/bioengineering13040374,2026,"Bioengineering (Basel, Switzerland)",87.98,not stated,no,0
+aptos_retinopathy,42082068,10.1016/j.ajo.2026.04.030,2026,American journal of ophthalmology,,patient-or-lesion,yes,0
+aptos_retinopathy,42144453,10.1038/s41598-026-48669-y,2026,Scientific reports,98.64,not stated,no,0
+aptos_retinopathy,42151890,10.1186/s12886-026-04897-4,2026,BMC ophthalmology,84.97,image,no,0
+aptos_retinopathy,42156815,10.1038/s41598-026-52418-6,2026,Scientific reports,99.12,not stated,yes,1
+aptos_retinopathy,42204233,10.1038/s41598-026-50608-w,2026,Scientific reports,,not stated,yes,0
+aptos_retinopathy,42265162,10.1038/s41598-026-55085-9,2026,Scientific reports,93.1,not stated,no,0
+aptos_retinopathy,42277173,10.1038/s41598-026-57053-9,2026,Scientific reports,96.68,not stated,no,1
+aptos_retinopathy,42297880,10.1038/s41598-026-56569-4,2026,Scientific reports,97.54,not stated,no,0
+aptos_retinopathy,42336935,10.1038/s41598-026-58292-6,2026,Scientific reports,,not stated,no,0
+aptos_retinopathy,42356608,10.3390/s26123636,2026,"Sensors (Basel, Switzerland)",,not stated,no,0
+aptos_retinopathy,42381712,10.1007/s40200-026-01938-z,2026,Journal of diabetes and metabolic disorders,85.0,not stated,no,0
+aptos_retinopathy,42386883,10.1038/s41598-026-59475-x,2026,Scientific reports,98.77,not stated,yes,1
+aptos_retinopathy,42476279,10.1016/j.pdpdt.2026.105581,2026,Photodiagnosis and photodynamic therapy,,not stated,no,0
+aptos_retinopathy,42490922,10.3389/frai.2026.1812599,2026,Frontiers in artificial intelligence,88.34,not stated,no,0
+aptos_retinopathy,42507684,10.1371/journal.pone.0350854,2026,PloS one,97.0,not stated,no,1
+aptos_retinopathy,42535112,10.3389/fmed.2026.1846788,2026,Frontiers in medicine,75.44,not stated,no,0
+aptos_retinopathy,42548661,10.3389/fmedt.2026.1826143,2026,Frontiers in medical technology,98.64,not stated,no,0
+aptos_retinopathy,42557287,10.1038/s41598-026-58690-w,2026,Scientific reports,93.8,not stated,yes,0
+aptos_retinopathy,42594579,10.1016/j.compbiomed.2026.111891,2026,Computers in biology and medicine,,not stated,yes,0
+aptos_retinopathy,42609287,10.3389/fendo.2026.1923216,2026,Frontiers in endocrinology,83.52,not stated,yes,0
+aptos_retinopathy,42651046,10.3390/diagnostics16162645,2026,"Diagnostics (Basel, Switzerland)",,not stated,yes,0
+aptos_retinopathy,42656658,10.1155/ijbi/4374759,2026,International journal of biomedical imaging,98.6,not stated,yes,0
+aptos_retinopathy,42688054,10.3389/fopht.2026.1762381,2026,Frontiers in ophthalmology,97.52,not stated,yes,0
+aptos_retinopathy,42692194,10.1016/j.mvr.2026.105009,2027,Microvascular research,98.09,not stated,yes,0
+aptos_retinopathy,42718854,10.3389/frai.2026.1913611,2026,Frontiers in artificial intelligence,,not stated,yes,0
+aptos_retinopathy,42739311,10.3390/diagnostics16172882,2026,"Diagnostics (Basel, Switzerland)",82.3,not stated,no,0
+aptos_retinopathy,42793843,10.3390/diagnostics16183058,2026,"Diagnostics (Basel, Switzerland)",87.0,not stated,no,1
+aptos_retinopathy,42882265,10.3390/diagnostics16193109,2026,"Diagnostics (Basel, Switzerland)",95.53,patient-or-lesion,yes,1
+aptos_retinopathy,42935559,10.3389/frai.2026.1932259,2026,Frontiers in artificial intelligence,95.1,not stated,yes,0
+aptos_retinopathy,42983492,10.1186/s13104-026-07957-6,2026,BMC research notes,,not stated,no,0
+aptos_retinopathy,43020978,10.1007/s10278-026-02454-5,2026,Journal of imaging informatics in medicine,96.8,not stated,yes,0
+aptos_retinopathy,43028467,10.3390/diagnostics16213596,2026,"Diagnostics (Basel, Switzerland)",,not stated,yes,0
+aptos_retinopathy,43045884,10.1007/s10278-026-02210-9,2026,Journal of imaging informatics in medicine,,not stated,no,0
+aptos_retinopathy,43087844,10.3390/biomedicines14112588,2026,Biomedicines,,not stated,yes,0
+aptos_retinopathy,43112189,10.1109/JBHI.2026.3758700,2026,IEEE journal of biomedical and health informatics,94.0,not stated,no,0
+aptos_retinopathy,43134501,10.3389/frai.2026.1941228,2026,Frontiers in artificial intelligence,,not stated,yes,0
+aptos_retinopathy,43160913,10.1016/j.jgeb.2026.100848,2026,"Journal, genetic engineering & biotechnology",98.52,image,no,1
+aptos_retinopathy,43174404,10.3390/diagnostics16234009,2026,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+aptos_retinopathy,43214148,10.1049/htl2.70111,2026,Healthcare technology letters,97.2,not stated,no,1
+brain_tumour_mri,31279167,10.1016/j.compbiomed.2019.103345,2019,Computers in biology and medicine,98.0,patient-or-lesion,no,0
+brain_tumour_mri,31980109,10.1016/j.artmed.2019.101779,2020,Artificial intelligence in medicine,99.0,not stated,no,0
+brain_tumour_mri,32980778,10.1016/j.compbiomed.2020.103993,2020,Computers in biology and medicine,,not stated,no,0
+brain_tumour_mri,33540873,10.3390/healthcare9020153,2021,"Healthcare (Basel, Switzerland)",97.3,not stated,no,0
+brain_tumour_mri,34122003,10.3389/fnins.2021.687496,2021,Frontiers in neuroscience,,not stated,no,0
+brain_tumour_mri,34234822,10.1155/2021/5513500,2021,International journal of biomedical imaging,98.8,not stated,yes,1
+brain_tumour_mri,34324425,10.1109/JBHI.2021.3100758,2022,IEEE journal of biomedical and health informatics,,not stated,no,0
+brain_tumour_mri,34679554,10.3390/diagnostics11101856,2021,"Diagnostics (Basel, Switzerland)",98.8,not stated,no,0
+brain_tumour_mri,35310201,10.3389/fpsyg.2022.848784,2022,Frontiers in psychology,98.97,not stated,no,0
+brain_tumour_mri,35326972,10.3390/healthcare10030494,2022,"Healthcare (Basel, Switzerland)",,not stated,no,0
+brain_tumour_mri,35408340,10.3390/s22072726,2022,"Sensors (Basel, Switzerland)",99.56,not stated,no,0
+brain_tumour_mri,35634047,10.1155/2022/7882924,2022,Computational intelligence and neuroscience,,not stated,no,0
+brain_tumour_mri,35940159,10.1016/j.compbiomed.2022.105775,2022,Computers in biology and medicine,99.14,patient-or-lesion,no,0
+brain_tumour_mri,36013557,10.3390/medicina58081090,2022,"Medicina (Kaunas, Lithuania)",98.92,not stated,no,0
+brain_tumour_mri,36147663,10.1016/j.csbj.2022.08.039,2022,Computational and structural biotechnology journal,100.0,not stated,no,0
+brain_tumour_mri,36236674,10.3390/s22197575,2022,"Sensors (Basel, Switzerland)",99.33,not stated,yes,0
+brain_tumour_mri,36290867,10.3390/curroncol29100590,2022,"Current oncology (Toronto, Ont.)",98.7,not stated,no,0
+brain_tumour_mri,36606077,10.1007/s13755-022-00203-w,2023,Health information science and systems,98.86,not stated,no,0
+brain_tumour_mri,36622465,10.1007/s10278-022-00752-2,2023,Journal of digital imaging,,not stated,no,0
+brain_tumour_mri,36832156,10.3390/diagnostics13040668,2023,"Diagnostics (Basel, Switzerland)",98.85,not stated,no,0
+brain_tumour_mri,36836415,10.3390/jpm13020181,2023,Journal of personalized medicine,98.0,not stated,no,1
+brain_tumour_mri,36836705,10.3390/life13020349,2023,"Life (Basel, Switzerland)",,not stated,no,0
+brain_tumour_mri,36950474,10.1016/j.ejro.2023.100484,2023,European journal of radiology open,97.0,not stated,no,0
+brain_tumour_mri,37018527,10.2174/1573405620666230328092218,2024,Current medical imaging,99.11,not stated,no,1
+brain_tumour_mri,37171681,10.1007/s12539-023-00571-1,2023,"Interdisciplinary sciences, computational life sciences",98.69,not stated,no,0
+brain_tumour_mri,37338739,10.1007/s11517-023-02824-z,2023,Medical & biological engineering & computing,,not stated,no,0
+brain_tumour_mri,37371810,10.3390/biomedicines11061715,2023,Biomedicines,,not stated,no,0
+brain_tumour_mri,37378946,10.31557/APJCP.2023.24.6.2141,2023,Asian Pacific journal of cancer prevention : APJCP,96.6,not stated,no,1
+brain_tumour_mri,37519206,10.2174/1573405620666230731120924,2024,Current medical imaging,95.14,not stated,no,1
+brain_tumour_mri,37756305,10.1371/journal.pone.0291200,2023,PloS one,100.0,not stated,no,0
+brain_tumour_mri,37859281,10.1016/j.compbiomed.2022.106183,2022,Computers in biology and medicine,99.57,patient-or-lesion,no,0
+brain_tumour_mri,38077569,10.7717/peerj-cs.1667,2023,PeerJ. Computer science,97.0,not stated,no,1
+brain_tumour_mri,38155247,10.1038/s41598-023-50505-6,2023,Scientific reports,99.06,not stated,no,0
+brain_tumour_mri,38223737,10.1016/j.heliyon.2023.e23866,2024,Heliyon,97.32,not stated,no,0
+brain_tumour_mri,38233516,10.1038/s41598-024-51867-1,2024,Scientific reports,99.3,not stated,no,0
+brain_tumour_mri,38390266,10.3389/fonc.2024.1335740,2024,Frontiers in oncology,99.8,not stated,no,0
+brain_tumour_mri,38534540,10.3390/bioengineering11030266,2024,"Bioengineering (Basel, Switzerland)",99.42,not stated,no,1
+brain_tumour_mri,38538708,10.1038/s41598-024-57970-7,2024,Scientific reports,99.75,not stated,no,0
+brain_tumour_mri,38684578,10.1007/s00432-024-05718-1,2024,Journal of cancer research and clinical oncology,,not stated,no,0
+brain_tumour_mri,38750436,10.1186/s12880-024-01261-0,2024,BMC medical imaging,98.0,not stated,no,0
+brain_tumour_mri,38933391,10.3389/fncom.2024.1418546,2024,Frontiers in computational neuroscience,99.0,not stated,no,0
+brain_tumour_mri,38957549,10.3389/fninf.2024.1414925,2024,Frontiers in neuroinformatics,98.6,not stated,no,0
+brain_tumour_mri,39060764,10.1007/s10278-024-01199-3,2025,Journal of imaging informatics in medicine,,not stated,no,0
+brain_tumour_mri,39061969,10.3390/biomedicines12071395,2024,Biomedicines,98.22,not stated,no,0
+brain_tumour_mri,39077759,10.3389/fphys.2024.1342572,2024,Frontiers in physiology,,not stated,no,0
+brain_tumour_mri,39202202,10.3390/diagnostics14161714,2024,"Diagnostics (Basel, Switzerland)",97.0,not stated,no,1
+brain_tumour_mri,39231857,10.1007/s10334-024-01203-5,2025,"Magma (New York, N.Y.)",,not stated,no,0
+brain_tumour_mri,39239397,10.3389/fneur.2024.1445882,2024,Frontiers in neurology,,not stated,no,0
+brain_tumour_mri,39241003,10.1371/journal.pone.0307825,2024,PloS one,97.1,not stated,no,0
+brain_tumour_mri,39333699,10.1038/s41598-024-73803-z,2024,Scientific reports,98.94,not stated,no,0
+brain_tumour_mri,39337926,10.3390/life14091143,2024,"Life (Basel, Switzerland)",96.0,not stated,yes,0
+brain_tumour_mri,39354009,10.1038/s41598-024-71893-3,2024,Scientific reports,96.08,not stated,no,1
+brain_tumour_mri,39357134,10.1016/j.compbiomed.2024.109183,2024,Computers in biology and medicine,95.42,not stated,no,0
+brain_tumour_mri,39367444,10.1186/s12911-024-02699-6,2024,BMC medical informatics and decision making,98.99,not stated,no,0
+brain_tumour_mri,39449697,10.1016/j.heliyon.2024.e38997,2024,Heliyon,,not stated,yes,0
+brain_tumour_mri,39457700,10.3390/biomedicines12102388,2024,Biomedicines,99.6,not stated,no,0
+brain_tumour_mri,39468107,10.1038/s41598-024-74731-8,2024,Scientific reports,,not stated,no,0
+brain_tumour_mri,39487431,10.1186/s12880-024-01476-1,2024,BMC medical imaging,99.87,not stated,no,0
+brain_tumour_mri,39494363,10.1093/braincomms/fcae372,2024,Brain communications,86.0,not stated,no,0
+brain_tumour_mri,39682619,10.3390/diagnostics14232710,2024,"Diagnostics (Basel, Switzerland)",99.8,not stated,no,0
+brain_tumour_mri,39766377,10.3390/brainsci14121178,2024,Brain sciences,,not stated,no,0
+brain_tumour_mri,39796749,10.3390/cancers17010121,2025,Cancers,98.73,not stated,no,0
+brain_tumour_mri,39875423,10.1038/s41598-025-86752-y,2025,Scientific reports,,not stated,no,0
+brain_tumour_mri,39917913,10.2174/0115734056333393250117164020,2025,Current medical imaging,94.0,not stated,no,0
+brain_tumour_mri,39947301,10.1016/j.jneumeth.2025.110392,2025,Journal of neuroscience methods,99.02,not stated,no,0
+brain_tumour_mri,39970997,10.1016/j.brainres.2025.149507,2025,Brain research,99.62,not stated,no,0
+brain_tumour_mri,39973780,10.1177/08953996241299996,2025,Journal of X-ray science and technology,95.0,not stated,no,0
+brain_tumour_mri,39987698,10.1016/j.compbiomed.2025.109893,2025,Computers in biology and medicine,,not stated,no,0
+brain_tumour_mri,40121246,10.1038/s41598-025-94267-9,2025,Scientific reports,,not stated,no,0
+brain_tumour_mri,40141673,10.3390/life15030327,2025,"Life (Basel, Switzerland)",96.11,not stated,no,1
+brain_tumour_mri,40190925,10.7759/cureus.80084,2025,Cureus,98.4,not stated,no,0
+brain_tumour_mri,40249992,10.1016/j.compbiomed.2025.110166,2025,Computers in biology and medicine,,not stated,no,0
+brain_tumour_mri,40255713,10.7759/cureus.80872,2025,Cureus,98.4,not stated,no,0
+brain_tumour_mri,40278017,10.3390/jimaging11040101,2025,Journal of imaging,99.4,not stated,no,0
+brain_tumour_mri,40334297,10.1016/j.compbiomed.2025.110242,2025,Computers in biology and medicine,,not stated,no,0
+brain_tumour_mri,40399378,10.1038/s41598-025-02209-2,2025,Scientific reports,99.67,not stated,no,0
+brain_tumour_mri,40436232,10.1016/j.brainres.2025.149704,2025,Brain research,98.8,not stated,no,1
+brain_tumour_mri,40505287,10.1016/j.compbiomed.2025.110531,2025,Computers in biology and medicine,,not stated,no,0
+brain_tumour_mri,40533703,10.1007/s12539-025-00708-4,2026,"Interdisciplinary sciences, computational life sciences",,not stated,no,0
+brain_tumour_mri,40543279,10.1016/j.compbiomed.2025.110515,2025,Computers in biology and medicine,99.29,not stated,yes,0
+brain_tumour_mri,40573532,10.3390/s25123645,2025,"Sensors (Basel, Switzerland)",,not stated,no,0
+brain_tumour_mri,40595383,10.1038/s41598-025-09311-5,2025,Scientific reports,99.41,not stated,no,0
+brain_tumour_mri,40610693,10.1007/s10278-025-01589-1,2026,Journal of imaging informatics in medicine,99.31,image,no,0
+brain_tumour_mri,40739060,10.1007/s12539-025-00743-1,2026,"Interdisciplinary sciences, computational life sciences",99.39,not stated,no,0
+brain_tumour_mri,40745471,10.1038/s41598-025-13155-4,2025,Scientific reports,96.41,image,no,0
+brain_tumour_mri,40764518,10.1038/s41598-025-11574-x,2025,Scientific reports,99.12,not stated,no,0
+brain_tumour_mri,40817362,10.1002/mp.18003,2025,Medical physics,99.55,not stated,no,1
+brain_tumour_mri,40858650,10.1038/s41598-025-04591-3,2025,Scientific reports,99.0,not stated,no,0
+brain_tumour_mri,40866773,10.1007/s12672-025-03501-3,2025,Discover oncology,96.9,not stated,no,1
+brain_tumour_mri,40870865,10.3390/diagnostics15162014,2025,"Diagnostics (Basel, Switzerland)",99.9,not stated,no,0
+brain_tumour_mri,40934072,10.1080/03091902.2025.2555950,2026,Journal of medical engineering & technology,99.0,not stated,no,0
+brain_tumour_mri,40940950,10.3390/cancers17172853,2025,Cancers,99.83,not stated,no,0
+brain_tumour_mri,40973910,10.1007/s10278-025-01686-1,2026,Journal of imaging informatics in medicine,,not stated,no,0
+brain_tumour_mri,40986620,10.1080/00207454.2025.2565445,2026,The International journal of neuroscience,99.33,not stated,no,0
+brain_tumour_mri,40993917,10.1002/mp.70028,2025,Medical physics,98.7,not stated,no,0
+brain_tumour_mri,41028788,10.1038/s41598-025-12973-w,2025,Scientific reports,99.16,not stated,no,0
+brain_tumour_mri,41059739,10.1088/2057-1976/ae062b,2025,Biomedical physics & engineering express,99.9,not stated,no,0
+brain_tumour_mri,41068102,10.1038/s41598-025-03752-8,2025,Scientific reports,99.84,not stated,no,0
+brain_tumour_mri,41071823,10.1371/journal.pone.0334430,2025,PloS one,98.73,not stated,no,0
+brain_tumour_mri,41079359,10.3389/fneur.2025.1646476,2025,Frontiers in neurology,,not stated,yes,0
+brain_tumour_mri,41125736,10.1038/s41598-025-20872-3,2025,Scientific reports,99.66,not stated,no,0
+brain_tumour_mri,41134912,10.1371/journal.pone.0335397,2025,PloS one,,not stated,no,0
+brain_tumour_mri,41170771,10.1080/01616412.2025.2574357,2026,Neurological research,98.86,not stated,no,0
+brain_tumour_mri,41174141,10.1038/s41598-025-23100-0,2025,Scientific reports,98.7,not stated,no,0
+brain_tumour_mri,41274606,10.1016/j.slast.2025.100371,2025,SLAS technology,96.09,not stated,no,0
+brain_tumour_mri,41412209,10.1016/j.brainres.2025.150117,2026,Brain research,98.33,not stated,no,0
+brain_tumour_mri,41466130,10.1038/s41598-025-33970-z,2025,Scientific reports,99.0,not stated,no,0
+brain_tumour_mri,41488085,10.3389/fmed.2025.1733180,2025,Frontiers in medicine,,not stated,no,0
+brain_tumour_mri,41559509,10.1007/s10278-025-01800-3,2026,Journal of imaging informatics in medicine,,not stated,no,0
+brain_tumour_mri,41578036,10.1007/s10571-025-01660-z,2026,Cellular and molecular neurobiology,99.69,not stated,no,0
+brain_tumour_mri,41699156,10.1038/s41598-026-39926-1,2026,Scientific reports,99.69,not stated,no,0
+brain_tumour_mri,41750714,10.3390/diagnostics16040565,2026,"Diagnostics (Basel, Switzerland)",99.2,not stated,no,1
+brain_tumour_mri,41796189,10.1038/s41598-026-42450-x,2026,Scientific reports,,not stated,no,0
+brain_tumour_mri,41801916,10.3791/69459,2026,Journal of visualized experiments : JoVE,99.53,not stated,no,1
+brain_tumour_mri,41803281,10.1038/s41598-026-43616-3,2026,Scientific reports,,not stated,yes,0
+brain_tumour_mri,41807104,10.1002/mp.70375,2026,Medical physics,99.8,not stated,no,1
+brain_tumour_mri,41866612,10.1038/s41598-026-44887-6,2026,Scientific reports,,not stated,no,0
+brain_tumour_mri,41883532,10.1177/20552076261431902,2026,Digital health,,not stated,no,0
+brain_tumour_mri,41955752,10.1016/j.compbiomed.2026.111675,2026,Computers in biology and medicine,98.5,not stated,no,1
+brain_tumour_mri,41967037,10.1080/00207454.2026.2656322,2026,The International journal of neuroscience,99.8,not stated,no,1
+brain_tumour_mri,41972366,10.1002/acm2.70560,2026,Journal of applied clinical medical physics,92.91,not stated,no,0
+brain_tumour_mri,42036459,10.1038/s41598-026-50213-x,2026,Scientific reports,99.29,not stated,no,0
+brain_tumour_mri,42054652,10.2196/84095,2026,JMIR medical informatics,,not stated,no,0
+brain_tumour_mri,42056374,10.1038/s41598-026-50194-x,2026,Scientific reports,98.4,not stated,no,0
+brain_tumour_mri,42058733,10.1177/20552076261418837,2026,Digital health,99.2,not stated,no,1
+brain_tumour_mri,42092367,10.1016/j.cmpb.2026.109409,2026,Computer methods and programs in biomedicine,,not stated,no,0
+brain_tumour_mri,42129232,10.1038/s41598-026-48825-4,2026,Scientific reports,,not stated,yes,0
+brain_tumour_mri,42168316,10.1038/s41598-026-53862-0,2026,Scientific reports,,not stated,no,0
+brain_tumour_mri,42209605,10.1038/s41598-026-53840-6,2026,Scientific reports,98.4,not stated,yes,0
+brain_tumour_mri,42236849,10.1038/s41598-026-55847-5,2026,Scientific reports,99.57,not stated,no,0
+brain_tumour_mri,42346896,10.3390/jimaging12060233,2026,Journal of imaging,99.54,not stated,no,0
+brain_tumour_mri,42439342,10.2174/0115734056507718260630052655,2026,Current medical imaging,,not stated,no,0
+brain_tumour_mri,42494969,10.3389/fgene.2026.1814786,2026,Frontiers in genetics,100.0,not stated,yes,0
+brain_tumour_mri,42511950,10.3390/biomedicines14071475,2026,Biomedicines,,not stated,yes,0
+brain_tumour_mri,42513423,10.3390/jcm15145508,2026,Journal of clinical medicine,,patient-or-lesion,yes,0
+brain_tumour_mri,42546738,10.1088/2057-1976/ae93b9,2026,Biomedical physics & engineering express,,not stated,no,0
+brain_tumour_mri,42557264,10.1038/s41598-026-63915-z,2026,Scientific reports,95.37,not stated,no,0
+brain_tumour_mri,42587644,10.3390/diagnostics16152407,2026,"Diagnostics (Basel, Switzerland)",,image,no,0
+brain_tumour_mri,42601923,10.3389/fonc.2026.1834400,2026,Frontiers in oncology,99.81,not stated,yes,0
+brain_tumour_mri,42603843,10.1007/s13246-026-01787-3,2026,Physical and engineering sciences in medicine,98.25,not stated,no,0
+brain_tumour_mri,42631578,10.3791/73365,2026,Journal of visualized experiments : JoVE,99.89,not stated,no,0
+brain_tumour_mri,42645663,10.1186/s42492-026-00230-4,2026,"Visual computing for industry, biomedicine, and art",,not stated,no,0
+brain_tumour_mri,42660973,10.1038/s41598-026-62348-y,2026,Scientific reports,,not stated,no,0
+brain_tumour_mri,42780957,10.1177/09727531261478452,2026,Annals of neurosciences,99.23,not stated,no,0
+brain_tumour_mri,42939075,10.3390/bioengineering13101220,2026,"Bioengineering (Basel, Switzerland)",,patient-or-lesion,no,0
+brain_tumour_mri,42970060,10.1007/s00117-026-01681-9,2026,"Radiologie (Heidelberg, Germany)",98.39,not stated,no,0
+brain_tumour_mri,43023424,10.1177/09287329261505561,2026,Technology and health care : official journal of the European Society for Engineering and Medicine,98.53,not stated,no,0
+brain_tumour_mri,43028359,10.3390/diagnostics16213485,2026,"Diagnostics (Basel, Switzerland)",,patient-or-lesion,no,0
+brain_tumour_mri,43028495,10.3390/diagnostics16213624,2026,"Diagnostics (Basel, Switzerland)",99.51,not stated,yes,0
+brain_tumour_mri,43080761,10.3389/frai.2026.1937548,2026,Frontiers in artificial intelligence,99.78,not stated,no,0
+brain_tumour_mri,43090685,10.3390/life16111864,2026,"Life (Basel, Switzerland)",98.3,patient-or-lesion,no,0
+brain_tumour_mri,43118502,10.1088/1873-4030/aec885,2026,Medical engineering & physics,,patient-or-lesion,no,0
+busi_ultrasound,32007839,10.1016/j.cmpb.2020.105361,2020,Computer methods and programs in biomedicine,94.62,not stated,no,0
+busi_ultrasound,33119515,10.1109/JBHI.2020.3034804,2021,IEEE journal of biomedical and health informatics,84.3,not stated,no,0
+busi_ultrasound,34766623,10.1002/mp.15341,2022,Medical physics,,not stated,yes,0
+busi_ultrasound,34982679,10.1109/TMI.2021.3140120,2022,IEEE transactions on medical imaging,,not stated,no,0
+busi_ultrasound,35161552,10.3390/s22030807,2022,"Sensors (Basel, Switzerland)",99.1,not stated,no,0
+busi_ultrasound,36191351,10.1016/j.cmpb.2022.107160,2022,Computer methods and programs in biomedicine,,not stated,no,0
+busi_ultrasound,36240598,10.1016/j.compbiomed.2022.106161,2022,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,36359497,10.3390/diagnostics12112654,2022,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,36421586,10.3390/healthcare10112262,2022,"Healthcare (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,36423314,10.1109/TMI.2022.3224459,2023,IEEE transactions on medical imaging,,not stated,no,0
+busi_ultrasound,36553891,10.3390/healthcare10122367,2022,"Healthcare (Basel, Switzerland)",92.31,not stated,no,0
+busi_ultrasound,36611361,10.3390/diagnostics13010069,2022,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,36638617,10.1016/j.compbiomed.2022.106533,2023,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,36641970,10.1016/j.compmedimag.2022.102173,2023,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,,not stated,no,0
+busi_ultrasound,36853584,10.1007/s11548-023-02849-7,2023,International journal of computer assisted radiology and surgery,,not stated,no,0
+busi_ultrasound,36951101,10.1177/01617346231162925,2023,Ultrasonic imaging,,not stated,no,0
+busi_ultrasound,37071938,10.1016/j.compbiomed.2023.106884,2023,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,37185374,10.1038/s41598-023-33357-y,2023,Scientific reports,,not stated,no,0
+busi_ultrasound,37370643,10.3390/bioengineering10060712,2023,"Bioengineering (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,37443636,10.3390/diagnostics13132242,2023,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,37509938,10.3390/e25070991,2023,"Entropy (Basel, Switzerland)",97.6,not stated,no,1
+busi_ultrasound,37528654,10.1002/mp.16662,2024,Medical physics,,not stated,no,0
+busi_ultrasound,37615845,10.1007/s11517-023-02908-w,2024,Medical & biological engineering & computing,,not stated,no,0
+busi_ultrasound,37666747,10.1016/j.acra.2023.08.006,2024,Academic radiology,,not stated,no,0
+busi_ultrasound,37679179,10.3934/mbe.2023682,2023,Mathematical biosciences and engineering : MBE,,not stated,no,0
+busi_ultrasound,37765827,10.3390/s23187772,2023,"Sensors (Basel, Switzerland)",86.13,not stated,no,0
+busi_ultrasound,37769402,10.1016/j.compmedimag.2023.102298,2023,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,,not stated,no,0
+busi_ultrasound,37809802,10.1016/j.heliyon.2023.e19585,2023,Heliyon,97.9,not stated,no,0
+busi_ultrasound,37896706,10.3390/s23208614,2023,"Sensors (Basel, Switzerland)",69.0,not stated,no,0
+busi_ultrasound,37930947,10.1371/journal.pone.0293615,2023,PloS one,,not stated,no,0
+busi_ultrasound,37975926,10.1007/s10916-023-02014-2,2023,Journal of medical systems,,not stated,no,0
+busi_ultrasound,38052553,10.3934/mbe.2023807,2023,Mathematical biosciences and engineering : MBE,,not stated,no,0
+busi_ultrasound,38056017,10.1088/1361-6560/ad1319,2023,Physics in medicine and biology,97.28,not stated,no,0
+busi_ultrasound,38074874,10.1016/j.heliyon.2023.e22406,2023,Heliyon,,not stated,no,0
+busi_ultrasound,38082737,10.1109/EMBC40787.2023.10340858,2023,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,,not stated,no,0
+busi_ultrasound,38083151,10.1109/EMBC40787.2023.10340293,2023,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,97.65,not stated,no,1
+busi_ultrasound,38221632,10.1186/s12938-024-01198-z,2024,Biomedical engineering online,,not stated,no,0
+busi_ultrasound,38259898,10.7717/peerj-cs.1798,2024,PeerJ. Computer science,,not stated,no,0
+busi_ultrasound,38335822,10.1016/j.compbiomed.2024.108103,2024,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,38409609,10.1007/s10278-024-01046-5,2024,Journal of imaging informatics in medicine,99.14,not stated,no,0
+busi_ultrasound,38424276,10.1007/s10278-024-01042-9,2024,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,38464559,10.1088/2632-2153/ad2e15,2024,Machine learning: science and technology,,not stated,no,0
+busi_ultrasound,38593830,10.1088/1361-6560/ad3cb3,2024,Physics in medicine and biology,,not stated,no,0
+busi_ultrasound,38667838,10.3390/e26040284,2024,"Entropy (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,38759586,10.1016/j.compbiomed.2024.108559,2024,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,38776830,10.1016/j.cmpb.2024.108235,2024,Computer methods and programs in biomedicine,,not stated,no,0
+busi_ultrasound,38795419,10.1016/j.compbiomed.2024.108616,2024,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,38820462,10.1371/journal.pone.0303670,2024,PloS one,,not stated,no,0
+busi_ultrasound,38840240,10.1186/s12880-024-01307-3,2024,BMC medical imaging,,not stated,no,0
+busi_ultrasound,38959911,10.1088/1361-6560/ad5ef3,2024,Physics in medicine and biology,,not stated,no,0
+busi_ultrasound,38986480,10.1088/1361-6560/ad61b6,2024,Physics in medicine and biology,,not stated,yes,0
+busi_ultrasound,39004046,10.1016/j.compbiomed.2024.108847,2024,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,39223507,10.1186/s12880-024-01404-3,2024,BMC medical imaging,99.14,not stated,no,0
+busi_ultrasound,39284343,10.1002/mp.17399,2024,Medical physics,,not stated,no,0
+busi_ultrasound,39354128,10.1038/s41598-024-74316-5,2024,Scientific reports,,not stated,yes,0
+busi_ultrasound,39485757,10.1371/journal.pone.0307916,2024,PloS one,,image,no,0
+busi_ultrasound,39491922,10.1016/j.compbiomed.2023.107579,2023,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,39594732,10.3390/cancers16223777,2024,Cancers,99.22,not stated,no,0
+busi_ultrasound,39601679,10.1080/07391102.2024.2430454,2026,Journal of biomolecular structure & dynamics,99.86,not stated,no,0
+busi_ultrasound,39647406,10.1016/j.cmpb.2024.108540,2025,Computer methods and programs in biomedicine,,not stated,no,0
+busi_ultrasound,39669767,10.1016/j.heliyon.2024.e33892,2024,Heliyon,,not stated,no,0
+busi_ultrasound,39709289,10.1016/j.ultrasmedbio.2024.11.014,2025,Ultrasound in medicine & biology,,not stated,yes,0
+busi_ultrasound,39762417,10.1038/s41598-024-84504-y,2025,Scientific reports,,not stated,no,0
+busi_ultrasound,39847155,10.1007/s11517-025-03301-5,2025,Medical & biological engineering & computing,,not stated,no,0
+busi_ultrasound,39851348,10.3390/bioengineering12010073,2025,"Bioengineering (Basel, Switzerland)",96.35,not stated,no,1
+busi_ultrasound,39854844,10.1088/1361-6560/adae4d,2025,Physics in medicine and biology,,not stated,no,0
+busi_ultrasound,39883373,10.1007/s11517-025-03304-2,2025,Medical & biological engineering & computing,,not stated,no,0
+busi_ultrasound,39885198,10.1038/s41598-024-80187-7,2025,Scientific reports,,not stated,no,0
+busi_ultrasound,39887423,10.1002/mp.17647,2025,Medical physics,,not stated,no,0
+busi_ultrasound,39919665,10.1016/j.compbiomed.2025.109762,2025,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,40030272,10.1109/JBHI.2024.3504829,2025,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,40030423,10.1109/JBHI.2024.3514134,2025,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,40031552,10.1109/JBHI.2025.3546345,2025,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,40031744,10.1109/TUFFC.2025.3539262,2025,"IEEE transactions on ultrasonics, ferroelectrics, and frequency control",,not stated,no,0
+busi_ultrasound,40040727,10.3389/fonc.2025.1517278,2025,Frontiers in oncology,,not stated,no,0
+busi_ultrasound,40103542,10.1002/mp.17751,2025,Medical physics,,not stated,no,0
+busi_ultrasound,40175822,10.1007/s10278-025-01487-6,2026,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,40184647,10.1016/j.ejmp.2025.104969,2025,Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB),,not stated,no,0
+busi_ultrasound,40301291,10.1007/s10278-025-01515-5,2026,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,40310342,10.3390/diagnostics15080944,2025,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,40368703,10.1016/j.ultrasmedbio.2025.04.006,2025,Ultrasound in medicine & biology,,not stated,yes,0
+busi_ultrasound,40374986,10.1007/s10278-025-01537-z,2026,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,40381258,10.1016/j.ejmp.2025.104993,2025,Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB),,not stated,no,0
+busi_ultrasound,40384647,10.21037/qims-2024-2561,2025,Quantitative imaging in medicine and surgery,,not stated,no,0
+busi_ultrasound,40394112,10.1038/s41598-025-97718-5,2025,Scientific reports,89.87,not stated,no,0
+busi_ultrasound,40397628,10.1109/JBHI.2025.3572088,2026,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,40436710,10.1016/j.acra.2025.05.007,2025,Academic radiology,,not stated,no,0
+busi_ultrasound,40523018,10.1371/journal.pdig.0000907,2025,PLOS digital health,95.5,not stated,no,0
+busi_ultrasound,40535105,10.3390/biomedinformatics4020050,2024,BioMedInformatics,,not stated,no,0
+busi_ultrasound,40536560,10.1007/s12672-025-02889-2,2025,Discover oncology,,not stated,no,0
+busi_ultrasound,40564466,10.3390/bioengineering12060651,2025,"Bioengineering (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,40580163,10.1080/24699322.2025.2523266,2025,"Computer assisted surgery (Abingdon, England)",,not stated,no,0
+busi_ultrasound,40607452,10.3389/frai.2025.1572433,2025,Frontiers in artificial intelligence,,not stated,no,0
+busi_ultrasound,40624391,10.1007/s12539-025-00726-2,2025,"Interdisciplinary sciences, computational life sciences",,not stated,no,0
+busi_ultrasound,40715330,10.1038/s41598-025-12070-y,2025,Scientific reports,99.1,not stated,no,0
+busi_ultrasound,40716230,10.1016/j.compbiomed.2025.110736,2025,Computers in biology and medicine,,not stated,no,0
+busi_ultrasound,40811338,10.1109/TCBBIO.2025.3565465,2025,IEEE transactions on computational biology and bioinformatics,95.77,not stated,no,0
+busi_ultrasound,40941725,10.3390/diagnostics15172235,2025,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,40989458,10.7717/peerj-cs.3033,2025,PeerJ. Computer science,,not stated,no,0
+busi_ultrasound,41024633,10.1002/jemt.70072,2026,Microscopy research and technique,,not stated,no,0
+busi_ultrasound,41086071,10.1109/JBHI.2025.3620256,2026,IEEE journal of biomedical and health informatics,94.23,not stated,yes,0
+busi_ultrasound,41181569,10.1177/20552076251390564,2025,Digital health,98.7,not stated,yes,0
+busi_ultrasound,41184423,10.1038/s41598-025-22262-1,2025,Scientific reports,97.02,not stated,no,0
+busi_ultrasound,41188774,10.1186/s12880-025-01954-0,2025,BMC medical imaging,,not stated,no,0
+busi_ultrasound,41199091,10.1007/s10278-025-01733-x,2026,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,41229616,10.3389/fmedt.2025.1674343,2025,Frontiers in medical technology,98.23,patient-or-lesion,no,0
+busi_ultrasound,41286401,10.1038/s41598-025-29841-2,2025,Scientific reports,,not stated,yes,0
+busi_ultrasound,41336113,10.1109/EMBC58623.2025.11253082,2025,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,,not stated,no,0
+busi_ultrasound,41471551,10.3390/s25247557,2025,"Sensors (Basel, Switzerland)",83.0,not stated,no,0
+busi_ultrasound,41499345,10.1002/mp.70246,2026,Medical physics,84.8,not stated,no,0
+busi_ultrasound,41516540,10.3390/s26010105,2025,"Sensors (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,41534111,10.1088/2057-1976/ae3830,2026,Biomedical physics & engineering express,,not stated,no,0
+busi_ultrasound,41595978,10.3390/bioengineering13010046,2025,"Bioengineering (Basel, Switzerland)",93.63,not stated,no,0
+busi_ultrasound,41660228,10.3389/frai.2025.1672488,2025,Frontiers in artificial intelligence,88.46,not stated,no,0
+busi_ultrasound,41682492,10.3390/s26030974,2026,"Sensors (Basel, Switzerland)",87.8,not stated,no,0
+busi_ultrasound,41688744,10.1038/s41746-026-02417-8,2026,NPJ digital medicine,,not stated,no,0
+busi_ultrasound,41750770,10.3390/diagnostics16040622,2026,"Diagnostics (Basel, Switzerland)",96.92,not stated,yes,0
+busi_ultrasound,41759454,10.1016/j.compbiomed.2026.111582,2026,Computers in biology and medicine,84.9,not stated,no,0
+busi_ultrasound,41797111,10.1016/j.compmedimag.2026.102739,2026,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,,not stated,no,0
+busi_ultrasound,41813733,10.1038/s41598-026-38218-y,2026,Scientific reports,99.24,not stated,no,0
+busi_ultrasound,41834014,10.1038/s41598-026-43127-1,2026,Scientific reports,,not stated,no,0
+busi_ultrasound,41868563,10.1117/1.JMI.13.2.024002,2026,"Journal of medical imaging (Bellingham, Wash.)",,not stated,no,0
+busi_ultrasound,41912956,10.1007/s10278-026-01939-7,2026,Journal of imaging informatics in medicine,99.23,not stated,no,0
+busi_ultrasound,41940107,10.3389/frai.2026.1752413,2026,Frontiers in artificial intelligence,97.8,not stated,no,0
+busi_ultrasound,41955155,10.1109/JBHI.2026.3682634,2026,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,42000898,10.1038/s41598-026-49376-4,2026,Scientific reports,,not stated,no,0
+busi_ultrasound,42049977,10.1038/s41598-026-49728-0,2026,Scientific reports,,not stated,no,0
+busi_ultrasound,42069816,10.1038/s41598-026-51534-7,2026,Scientific reports,98.0,not stated,no,0
+busi_ultrasound,42072802,10.3390/diagnostics16081176,2026,"Diagnostics (Basel, Switzerland)",97.95,not stated,no,0
+busi_ultrasound,42072828,10.3390/diagnostics16081203,2026,"Diagnostics (Basel, Switzerland)",,image,yes,0
+busi_ultrasound,42147876,10.21037/qims-2025-1-517,2026,Quantitative imaging in medicine and surgery,,not stated,yes,0
+busi_ultrasound,42147959,10.21037/qims-2024-2496,2026,Quantitative imaging in medicine and surgery,96.0,not stated,no,0
+busi_ultrasound,42188231,10.3390/jimaging12050194,2026,Journal of imaging,96.54,not stated,no,0
+busi_ultrasound,42194327,10.3390/bioengineering13050570,2026,"Bioengineering (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,42196903,10.3390/diagnostics16101537,2026,"Diagnostics (Basel, Switzerland)",,patient-or-lesion,yes,0
+busi_ultrasound,42279497,10.3390/diagnostics16111629,2026,"Diagnostics (Basel, Switzerland)",92.5,patient-or-lesion,no,0
+busi_ultrasound,42351547,10.3390/diagnostics16121888,2026,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+busi_ultrasound,42373722,10.1038/s41598-026-59234-y,2026,Scientific reports,,not stated,no,0
+busi_ultrasound,42399284,10.1038/s41598-026-59928-3,2026,Scientific reports,,not stated,no,0
+busi_ultrasound,42403059,10.1177/01617346261463796,2026,Ultrasonic imaging,,not stated,no,0
+busi_ultrasound,42406752,10.3791/70011,2026,Journal of visualized experiments : JoVE,99.0,not stated,no,0
+busi_ultrasound,42433510,10.21037/qims-2026-1-0333,2026,Quantitative imaging in medicine and surgery,,image,yes,0
+busi_ultrasound,42436892,10.1177/20552076261467802,2026,Digital health,,not stated,no,0
+busi_ultrasound,42455210,10.1007/s11517-026-03632-x,2026,Medical & biological engineering & computing,,not stated,yes,0
+busi_ultrasound,42463622,10.1007/s10278-026-02114-8,2026,Journal of imaging informatics in medicine,,not stated,no,0
+busi_ultrasound,42506148,10.3390/jimaging12070302,2026,Journal of imaging,,not stated,no,0
+busi_ultrasound,42542410,10.1016/j.ultrasmedbio.2026.07.004,2026,Ultrasound in medicine & biology,,not stated,yes,0
+busi_ultrasound,42545178,10.1002/mp.70620,2026,Medical physics,,not stated,yes,0
+busi_ultrasound,42610323,10.1177/01617346261467356,2026,Ultrasonic imaging,,not stated,no,0
+busi_ultrasound,42623722,10.1016/j.ctarc.2026.101374,2026,Cancer treatment and research communications,,not stated,no,0
+busi_ultrasound,42637640,10.1016/j.ultrasmedbio.2026.07.032,2026,Ultrasound in medicine & biology,,not stated,no,0
+busi_ultrasound,42745115,10.1007/s10278-026-02295-2,2026,Journal of imaging informatics in medicine,,patient-or-lesion,no,0
+busi_ultrasound,42752677,10.1371/journal.pone.0353628,2026,PloS one,95.11,not stated,no,0
+busi_ultrasound,42791830,10.3390/bioengineering13090956,2026,"Bioengineering (Basel, Switzerland)",68.8,not stated,no,0
+busi_ultrasound,42803427,10.1177/01617346261483586,2026,Ultrasonic imaging,99.59,not stated,no,0
+busi_ultrasound,42804475,10.1371/journal.pdig.0001747,2026,PLOS digital health,92.0,not stated,no,0
+busi_ultrasound,42934774,10.1186/s40644-026-01097-7,2026,Cancer imaging : the official publication of the International Cancer Imaging Society,,not stated,yes,0
+busi_ultrasound,43000665,10.1002/acm2.70891,2026,Journal of applied clinical medical physics,,not stated,no,0
+busi_ultrasound,43000994,10.1177/01617346261501087,2026,Ultrasonic imaging,,not stated,yes,0
+busi_ultrasound,43021135,10.1186/s12880-026-02687-4,2026,BMC medical imaging,,not stated,no,0
+busi_ultrasound,43073782,10.1186/s12880-026-03007-6,2026,BMC medical imaging,93.16,image,no,0
+busi_ultrasound,43165298,10.1109/JBHI.2026.3762059,2026,IEEE journal of biomedical and health informatics,,not stated,no,0
+busi_ultrasound,43174420,10.3390/diagnostics16234026,2026,"Diagnostics (Basel, Switzerland)",82.68,not stated,no,0
+covid_radiography,33438548,10.2174/1573405617999210112195450,2021,Current medical imaging,91.8,not stated,no,0
+covid_radiography,33526961,10.1016/j.chaos.2021.110713,2021,"Chaos, solitons, and fractals",97.67,not stated,no,0
+covid_radiography,33564340,10.1007/s12559-020-09775-9,2021,Cognitive computation,99.69,not stated,no,1
+covid_radiography,33589854,10.1016/j.chaos.2021.110749,2021,"Chaos, solitons, and fractals",97.4,not stated,yes,1
+covid_radiography,33788696,10.1109/JBHI.2021.3069798,2021,IEEE journal of biomedical and health informatics,,not stated,no,0
+covid_radiography,33809665,10.3390/ijerph18063056,2021,International journal of environmental research and public health,99.0,image,no,1
+covid_radiography,34103766,10.1016/j.patcog.2021.108055,2021,Pattern recognition,98.2,not stated,no,1
+covid_radiography,34229144,10.1016/j.compbiomed.2021.104585,2021,Computers in biology and medicine,99.02,not stated,yes,1
+covid_radiography,34305327,10.1007/s00530-021-00824-3,2022,Multimedia systems,,not stated,no,0
+covid_radiography,34365278,10.1016/j.compbiomed.2021.104729,2021,Computers in biology and medicine,96.8,not stated,no,1
+covid_radiography,34394338,10.1155/2021/9996737,2021,Computational intelligence and neuroscience,100.0,not stated,no,1
+covid_radiography,34471647,10.1117/1.JMI.8.S1.017504,2021,"Journal of medical imaging (Bellingham, Wash.)",99.37,not stated,no,0
+covid_radiography,34502702,10.3390/s21175813,2021,"Sensors (Basel, Switzerland)",,not stated,yes,0
+covid_radiography,34507159,10.1016/j.compbiomed.2021.104834,2021,Computers in biology and medicine,99.53,not stated,no,0
+covid_radiography,34659742,10.1007/s13755-021-00166-4,2021,Health information science and systems,95.0,not stated,yes,0
+covid_radiography,34703103,10.4103/jmp.JMP_22_21,2021,Journal of medical physics,94.96,not stated,no,1
+covid_radiography,34723208,10.1007/s42979-021-00881-5,2022,SN computer science,97.11,not stated,no,0
+covid_radiography,34829319,10.3390/diagnostics11111972,2021,"Diagnostics (Basel, Switzerland)",95.63,not stated,no,0
+covid_radiography,34847386,10.1016/j.compbiomed.2021.105047,2022,Computers in biology and medicine,,not stated,no,0
+covid_radiography,34898851,10.1002/ima.22659,2022,International journal of imaging systems and technology,99.6,not stated,no,0
+covid_radiography,35013650,10.1007/s00521-021-06737-6,2022,Neural computing & applications,99.66,not stated,no,0
+covid_radiography,35342787,10.1016/j.imu.2022.100916,2022,Informatics in medicine unlocked,,not stated,no,0
+covid_radiography,35502295,10.1016/j.compeleceng.2022.108018,2022,Computers & electrical engineering : an international journal,,not stated,no,0
+covid_radiography,36104401,10.1038/s41598-022-18463-7,2022,Scientific reports,,not stated,no,0
+covid_radiography,36185320,10.1007/s11042-022-13826-8,2023,Multimedia tools and applications,,not stated,no,0
+covid_radiography,36208598,10.1016/j.compbiomed.2022.106092,2022,Computers in biology and medicine,94.0,not stated,no,1
+covid_radiography,36311473,10.1016/j.chemolab.2022.104695,2022,Chemometrics and intelligent laboratory systems : an international journal sponsored by the Chemometrics Society,99.8,not stated,no,0
+covid_radiography,36359413,10.3390/diagnostics12112569,2022,"Diagnostics (Basel, Switzerland)",99.19,not stated,no,0
+covid_radiography,36441101,10.1016/j.jmir.2022.10.190,2022,Journal of medical imaging and radiation sciences,95.4,not stated,no,1
+covid_radiography,36611368,10.3390/diagnostics13010076,2022,"Diagnostics (Basel, Switzerland)",98.98,not stated,no,0
+covid_radiography,36611454,10.3390/diagnostics13010162,2023,"Diagnostics (Basel, Switzerland)",99.98,not stated,no,0
+covid_radiography,36789158,10.1109/ACCESS.2021.3083516,2021,"IEEE access : practical innovations, open solutions",,not stated,no,0
+covid_radiography,36811125,10.1007/s42979-022-01653-5,2023,SN computer science,94.17,not stated,no,1
+covid_radiography,36819118,10.1016/j.bbe.2023.01.005,2023,Biocybernetics and biomedical engineering,,not stated,no,0
+covid_radiography,37251492,10.1016/j.heliyon.2023.e16552,2023,Heliyon,98.55,not stated,no,0
+covid_radiography,37362283,10.1007/s00500-023-08135-7,2023,Soft computing,,not stated,no,0
+covid_radiography,37362699,10.1007/s11042-023-15903-y,2023,Multimedia tools and applications,98.0,not stated,no,0
+covid_radiography,37508877,10.3390/bioengineering10070850,2023,"Bioengineering (Basel, Switzerland)",97.0,not stated,no,0
+covid_radiography,37568925,10.3390/diagnostics13152562,2023,"Diagnostics (Basel, Switzerland)",98.72,not stated,no,1
+covid_radiography,37656697,10.1371/journal.pone.0290968,2023,PloS one,,not stated,no,0
+covid_radiography,37754941,10.3390/jimaging9090177,2023,Journal of imaging,,not stated,no,0
+covid_radiography,38812845,10.1177/20552076241257045,2024,Digital health,98.48,not stated,no,1
+covid_radiography,39184667,10.7759/cureus.65444,2024,Cureus,,not stated,no,0
+covid_radiography,39613790,10.1038/s41598-024-80826-z,2024,Scientific reports,,not stated,no,0
+covid_radiography,39728225,10.3390/jimaging10120328,2024,Journal of imaging,,not stated,no,0
+covid_radiography,40599379,10.1155/pm/6614016,2025,Pulmonary medicine,,not stated,no,1
+covid_radiography,41327768,10.2174/0115734056392646251021111437,2026,Current medical imaging,,not stated,no,0
+covid_radiography,41427114,10.3389/fradi.2025.1660479,2025,Frontiers in radiology,88.0,not stated,no,0
+ham10000,30106392,10.1038/sdata.2018.161,2018,Scientific data,,not stated,no,0
+ham10000,31426482,10.3390/jcm8081241,2019,Journal of clinical medicine,83.59,not stated,no,0
+ham10000,32294962,10.3390/diagnostics10040217,2020,"Diagnostics (Basel, Switzerland)",92.5,not stated,no,0
+ham10000,33211346,10.1111/1346-8138.15683,2021,The Journal of dermatology,85.8,not stated,no,0
+ham10000,33323271,10.1016/S2589-7500(19)30108-6,2019,The Lancet. Digital health,,not stated,yes,0
+ham10000,33327315,10.1097/MD.0000000000023568,2020,Medicine,84.0,not stated,no,0
+ham10000,33364218,10.31661/jbpe.v0i0.2004-1107,2020,Journal of biomedical physics & engineering,84.0,not stated,no,0
+ham10000,33750716,10.1109/JBHI.2021.3067789,2021,IEEE journal of biomedical and health informatics,,not stated,no,0
+ham10000,33919583,10.3390/s21082852,2021,"Sensors (Basel, Switzerland)",85.0,not stated,no,0
+ham10000,33947117,10.3390/diagnostics11050811,2021,"Diagnostics (Basel, Switzerland)",90.67,not stated,no,0
+ham10000,34153625,10.1016/j.media.2021.102106,2021,Medical image analysis,,not stated,no,0
+ham10000,34456459,10.1007/978-3-030-05831-9_16,2020,Lecture notes-monograph series,,not stated,no,0
+ham10000,34546933,10.1109/TCYB.2021.3069920,2022,IEEE transactions on cybernetics,,not stated,no,0
+ham10000,34884146,10.3390/s21238142,2021,"Sensors (Basel, Switzerland)",90.48,not stated,no,0
+ham10000,34891799,10.1109/EMBC46164.2021.9630047,2021,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,,not stated,no,0
+ham10000,34912449,10.1155/2021/9619079,2021,Computational intelligence and neuroscience,91.7,not stated,no,0
+ham10000,35028864,10.1007/s11517-021-02473-0,2022,Medical & biological engineering & computing,94.59,not stated,no,0
+ham10000,35051835,10.1016/j.cmpb.2022.106624,2022,Computer methods and programs in biomedicine,,not stated,no,0
+ham10000,35161553,10.3390/s22030799,2022,"Sensors (Basel, Switzerland)",93.4,not stated,no,0
+ham10000,35254677,10.1111/srt.13145,2022,Skin research and technology : official journal of International Society for Bioengineering and the Skin (ISBS) [and] International Society for Digital Imaging of Skin (ISDIS) [and] International Society for Skin Imaging (ISSI),,not stated,no,0
+ham10000,35461690,10.1016/S2589-7500(22)00021-8,2022,The Lancet. Digital health,,not stated,yes,0
+ham10000,35684627,10.3390/s22114008,2022,"Sensors (Basel, Switzerland)",,not stated,no,0
+ham10000,35746180,10.3390/s22124399,2022,"Sensors (Basel, Switzerland)",,not stated,no,0
+ham10000,35845738,10.1155/2022/6805460,2022,Contrast media & molecular imaging,87.22,not stated,no,0
+ham10000,35893586,10.3390/mps5040060,2022,Methods and protocols,,not stated,no,0
+ham10000,35985337,10.1088/1361-6560/ac8b60,2022,Physics in medicine and biology,,not stated,no,0
+ham10000,36037629,10.1016/j.compbiomed.2022.105939,2022,Computers in biology and medicine,94.3,not stated,no,0
+ham10000,36126072,10.1371/journal.pone.0274896,2022,PloS one,98.9,image,no,0
+ham10000,36140447,10.3390/diagnostics12092048,2022,"Diagnostics (Basel, Switzerland)",97.85,not stated,no,0
+ham10000,36140516,10.3390/diagnostics12092115,2022,"Diagnostics (Basel, Switzerland)",91.0,not stated,no,0
+ham10000,36159141,10.5826/dpc.1203a126,2022,Dermatology practical & conceptual,,not stated,no,0
+ham10000,36209623,10.1016/j.cmpb.2022.107166,2022,Computer methods and programs in biomedicine,91.6,not stated,no,0
+ham10000,36236628,10.3390/s22197530,2022,"Sensors (Basel, Switzerland)",90.0,not stated,no,0
+ham10000,36307467,10.1038/s41598-022-22644-9,2022,Scientific reports,95.18,not stated,no,0
+ham10000,36335811,10.1016/j.compbiomed.2022.106231,2022,Computers in biology and medicine,,not stated,no,0
+ham10000,36378795,10.1109/TMI.2022.3220706,2023,IEEE transactions on medical imaging,,not stated,no,0
+ham10000,36385676,10.1007/s10278-022-00740-6,2023,Journal of digital imaging,,not stated,no,0
+ham10000,36428808,10.3390/cancers14225716,2022,Cancers,94.05,not stated,no,0
+ham10000,36554004,10.3390/healthcare10122481,2022,"Healthcare (Basel, Switzerland)",86.0,not stated,no,0
+ham10000,36591602,10.1117/1.JMI.9.6.064004,2022,"Journal of medical imaging (Bellingham, Wash.)",,not stated,no,0
+ham10000,36701878,10.1016/j.neunet.2023.01.022,2023,Neural networks : the official journal of the International Neural Network Society,98.57,not stated,no,0
+ham10000,36766490,10.3390/diagnostics13030385,2023,"Diagnostics (Basel, Switzerland)",99.14,not stated,no,1
+ham10000,36805279,10.1016/j.cmpb.2023.107408,2023,Computer methods and programs in biomedicine,,not stated,no,0
+ham10000,36860140,10.1002/jemt.24307,2023,Microscopy research and technique,,not stated,no,0
+ham10000,37046840,10.3390/cancers15072179,2023,Cancers,94.17,not stated,no,1
+ham10000,37058446,10.1371/journal.pone.0284437,2023,PloS one,84.3,not stated,no,0
+ham10000,37084639,10.1016/j.compbiomed.2023.106952,2023,Computers in biology and medicine,,not stated,no,0
+ham10000,37206141,10.1364/BOE.483828,2023,Biomedical optics express,,not stated,no,0
+ham10000,37231287,10.1007/s10278-023-00837-6,2023,Journal of digital imaging,,not stated,no,0
+ham10000,37238299,10.3390/diagnostics13101815,2023,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+ham10000,37322306,10.1007/s10278-023-00848-3,2023,Journal of digital imaging,95.82,not stated,no,1
+ham10000,37346069,10.3389/fonc.2023.1151257,2023,Frontiers in oncology,91.5,not stated,no,0
+ham10000,37364532,10.1016/j.compbiomed.2023.107154,2023,Computers in biology and medicine,88.71,not stated,no,0
+ham10000,37370662,10.3390/bioengineering10060732,2023,"Bioengineering (Basel, Switzerland)",92.65,not stated,yes,0
+ham10000,37385859,10.1016/j.isatra.2023.06.016,2023,ISA transactions,,not stated,no,0
+ham10000,37407845,10.1007/s10278-023-00862-5,2023,Journal of digital imaging,97.2,not stated,no,0
+ham10000,37509267,10.3390/cancers15143604,2023,Cancers,96.97,not stated,no,0
+ham10000,37517324,10.1016/j.compbiomed.2023.107280,2023,Computers in biology and medicine,,not stated,no,0
+ham10000,37568894,10.3390/diagnostics13152531,2023,"Diagnostics (Basel, Switzerland)",95.6,not stated,no,1
+ham10000,37761291,10.3390/diagnostics13182924,2023,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+ham10000,37840254,10.1177/09544119231198823,2023,"Proceedings of the Institution of Mechanical Engineers. Part H, Journal of engineering in medicine",98.86,not stated,no,0
+ham10000,37850173,10.34133/2022/9765307,2022,BME frontiers,,not stated,no,0
+ham10000,37859280,10.1016/j.compbiomed.2022.106170,2022,Computers in biology and medicine,97.8,not stated,no,0
+ham10000,37871038,10.1371/journal.pone.0293266,2023,PloS one,94.96,not stated,no,0
+ham10000,38083686,10.1109/EMBC40787.2023.10340135,2023,Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference,93.4,not stated,no,0
+ham10000,38201399,10.3390/diagnostics14010089,2023,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+ham10000,38201535,10.3390/cancers16010108,2023,Cancers,,not stated,no,0
+ham10000,38232452,10.1016/j.compbiomed.2024.107988,2024,Computers in biology and medicine,,not stated,no,0
+ham10000,38292449,10.3389/fphys.2023.1324042,2023,Frontiers in physiology,99.98,not stated,no,0
+ham10000,38344227,10.1155/2024/3022192,2024,International journal of biomedical imaging,96.15,not stated,no,0
+ham10000,38383520,10.1038/s41598-024-54212-8,2024,Scientific reports,98.86,not stated,no,0
+ham10000,38407684,10.1186/s43046-024-00210-w,2024,Journal of the Egyptian National Cancer Institute,95.0,not stated,no,0
+ham10000,38435616,10.7717/peerj-cs.1884,2024,PeerJ. Computer science,95.7,not stated,no,0
+ham10000,38480028,10.1016/j.currproblcancer.2024.101077,2024,Current problems in cancer,,not stated,no,0
+ham10000,38535056,10.3390/diagnostics14060636,2024,"Diagnostics (Basel, Switzerland)",98.0,not stated,no,1
+ham10000,38755104,10.4258/hir.2024.30.2.140,2024,Healthcare informatics research,,not stated,yes,0
+ham10000,38761501,10.1016/j.compbiomed.2024.108594,2024,Computers in biology and medicine,94.0,not stated,no,0
+ham10000,38817855,10.7150/jca.94759,2024,Journal of Cancer,,not stated,yes,0
+ham10000,38925085,10.1016/j.compbiomed.2024.108798,2024,Computers in biology and medicine,96.5,not stated,no,0
+ham10000,39001229,10.3390/diagnostics14131338,2024,"Diagnostics (Basel, Switzerland)",93.2,not stated,no,0
+ham10000,39090261,10.1038/s41598-024-68749-1,2024,Scientific reports,97.66,not stated,no,0
+ham10000,39095688,10.1186/s12880-024-01356-8,2024,BMC medical imaging,97.78,not stated,no,0
+ham10000,39100361,10.1021/acsomega.4c03640,2024,ACS omega,94.0,not stated,no,0
+ham10000,39105091,10.1016/j.mex.2024.102839,2024,MethodsX,99.54,not stated,no,0
+ham10000,39223468,10.1186/s12880-024-01400-7,2024,BMC medical imaging,81.04,not stated,no,0
+ham10000,39354294,10.1007/s10278-024-01271-y,2025,Journal of imaging informatics in medicine,98.6,not stated,no,1
+ham10000,39410645,10.3390/diagnostics14192242,2024,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+ham10000,39436477,10.1007/s10278-024-01290-9,2025,Journal of imaging informatics in medicine,98.72,not stated,no,1
+ham10000,39442440,10.1016/j.compbiomed.2024.109258,2024,Computers in biology and medicine,97.8,not stated,no,0
+ham10000,39497838,10.3389/fmed.2024.1487270,2024,Frontiers in medicine,99.28,not stated,no,0
+ham10000,39523747,10.1080/07357907.2024.2422602,2024,Cancer investigation,98.19,not stated,no,0
+ham10000,39557738,10.1007/s10278-024-01327-z,2025,Journal of imaging informatics in medicine,89.4,not stated,no,0
+ham10000,39573895,10.1002/jemt.24736,2025,Microscopy research and technique,93.24,not stated,no,0
+ham10000,39591879,10.1016/j.artmed.2024.103024,2025,Artificial intelligence in medicine,,not stated,no,0
+ham10000,39606634,10.3389/fmed.2024.1495576,2024,Frontiers in medicine,99.0,not stated,no,0
+ham10000,39642171,10.1371/journal.pone.0312598,2024,PloS one,97.8,not stated,no,0
+ham10000,39716023,10.1111/exd.70020,2024,Experimental dermatology,98.7,not stated,no,0
+ham10000,39728229,10.3390/jimaging10120332,2024,Journal of imaging,86.1,not stated,no,0
+ham10000,39735286,10.1002/hcs2.121,2024,Health care science,96.0,not stated,no,0
+ham10000,39737619,10.1111/ddg.15608,2025,Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG,,not stated,no,0
+ham10000,39744476,10.7150/jca.101574,2025,Journal of Cancer,94.7,not stated,no,0
+ham10000,39774273,10.1038/s41598-024-84949-1,2025,Scientific reports,99.02,not stated,no,0
+ham10000,39779772,10.1038/s41598-024-84864-5,2025,Scientific reports,94.7,not stated,no,0
+ham10000,39795627,10.3390/diagnostics15010099,2025,"Diagnostics (Basel, Switzerland)",94.11,not stated,no,0
+ham10000,39816700,10.1049/htl2.12120,2025,Healthcare technology letters,93.24,not stated,no,0
+ham10000,39820868,10.1371/journal.pone.0315120,2025,PloS one,,not stated,no,0
+ham10000,39860766,10.3390/s25020394,2025,"Sensors (Basel, Switzerland)",95.87,not stated,no,0
+ham10000,39888306,10.1002/jemt.24792,2025,Microscopy research and technique,99.56,not stated,no,1
+ham10000,39891245,10.1186/s12911-025-02889-w,2025,BMC medical informatics and decision making,99.86,not stated,no,1
+ham10000,39893183,10.1038/s41597-025-04382-5,2025,Scientific data,,not stated,no,0
+ham10000,39972014,10.1038/s41598-025-90418-0,2025,Scientific reports,88.2,not stated,yes,0
+ham10000,39979375,10.1038/s41598-025-90423-3,2025,Scientific reports,95.14,not stated,no,0
+ham10000,39996140,10.1155/ijbc/4362941,2025,International journal of breast cancer,99.3,not stated,no,0
+ham10000,40031985,10.12122/j.issn.1673-4254.2025.02.22,2025,Nan fang yi ke da xue xue bao = Journal of Southern Medical University,,not stated,no,0
+ham10000,40033075,10.1038/s41598-025-92293-1,2025,Scientific reports,98.38,not stated,no,0
+ham10000,40055411,10.1038/s41598-025-92447-1,2025,Scientific reports,,not stated,no,0
+ham10000,40056037,10.1002/jemt.24823,2025,Microscopy research and technique,98.89,not stated,no,1
+ham10000,40075789,10.3390/diagnostics15050541,2025,"Diagnostics (Basel, Switzerland)",99.31,not stated,no,0
+ham10000,40104314,10.55730/1300-0144.5954,2025,Turkish journal of medical sciences,,not stated,no,0
+ham10000,40117795,10.1016/j.compbiomed.2025.110007,2025,Computers in biology and medicine,,not stated,no,0
+ham10000,40130244,10.3389/fmed.2025.1524146,2025,Frontiers in medicine,98.0,not stated,no,1
+ham10000,40132163,10.1371/journal.pone.0317181,2025,PloS one,,not stated,no,0
+ham10000,40150034,10.3390/diagnostics15060691,2025,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+ham10000,40250215,10.1016/j.compmedimag.2025.102547,2025,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,,not stated,no,0
+ham10000,40375427,10.1016/j.compbiomed.2025.110299,2025,Computers in biology and medicine,94.3,not stated,no,0
+ham10000,40489276,10.1109/JBHI.2025.3578125,2026,IEEE journal of biomedical and health informatics,,not stated,no,0
+ham10000,40493466,10.1109/JBHI.2025.3578419,2025,IEEE journal of biomedical and health informatics,,not stated,no,0
+ham10000,40535694,10.62347/WOHQ8174,2025,American journal of translational research,93.6,not stated,no,0
+ham10000,40536067,10.1080/07357907.2025.2518400,2025,Cancer investigation,,not stated,no,0
+ham10000,40561935,10.1016/j.compmedimag.2025.102588,2025,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,95.73,not stated,no,0
+ham10000,40594676,10.1038/s41598-025-05675-w,2025,Scientific reports,99.8,not stated,no,0
+ham10000,40597254,10.1186/s12911-025-03051-2,2025,BMC medical informatics and decision making,91.3,not stated,no,0
+ham10000,40640352,10.1038/s41598-025-08954-8,2025,Scientific reports,,not stated,no,0
+ham10000,40652759,10.1016/j.compbiomed.2025.110729,2025,Computers in biology and medicine,91.51,not stated,no,0
+ham10000,40666627,10.1177/20552076251351858,2025,Digital health,97.11,not stated,no,0
+ham10000,40729084,10.31557/APJCP.2025.26.7.2607,2025,Asian Pacific journal of cancer prevention : APJCP,94.6,not stated,no,0
+ham10000,40740955,10.3389/fmed.2025.1589587,2025,Frontiers in medicine,,not stated,no,0
+ham10000,40802539,10.2196/66561,2025,JMIR AI,88.0,not stated,no,0
+ham10000,40803055,10.1016/j.compmedimag.2025.102611,2025,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,,not stated,no,0
+ham10000,40811190,10.1109/TCBBIO.2025.3596589,2026,IEEE transactions on computational biology and bioinformatics,,not stated,no,0
+ham10000,40876751,10.1016/j.jare.2025.08.039,2026,Journal of advanced research,90.5,not stated,no,0
+ham10000,40897750,10.1038/s41598-025-01319-1,2025,Scientific reports,96.25,not stated,no,0
+ham10000,40951333,10.3389/frai.2025.1608837,2025,Frontiers in artificial intelligence,,not stated,no,0
+ham10000,40969169,10.3389/frai.2025.1612502,2025,Frontiers in artificial intelligence,90.0,not stated,no,1
+ham10000,41021995,10.1016/j.cmpb.2025.109081,2026,Computer methods and programs in biomedicine,,not stated,no,0
+ham10000,41023017,10.1038/s41598-025-18202-8,2025,Scientific reports,,not stated,yes,0
+ham10000,41038982,10.1038/s41598-025-17300-x,2025,Scientific reports,,not stated,yes,0
+ham10000,41092791,10.1016/j.compbiolchem.2025.108713,2026,Computational biology and chemistry,92.12,not stated,no,0
+ham10000,41158448,10.3389/fmed.2025.1681542,2025,Frontiers in medicine,,not stated,no,0
+ham10000,41162506,10.1038/s41598-025-21783-z,2025,Scientific reports,,not stated,no,0
+ham10000,41180465,10.3389/fdgth.2025.1478688,2025,Frontiers in digital health,96.1,not stated,no,0
+ham10000,41233380,10.1038/s41598-025-23403-2,2025,Scientific reports,95.88,not stated,no,0
+ham10000,41249393,10.1038/s41598-025-24081-w,2025,Scientific reports,97.1,not stated,no,0
+ham10000,41285940,10.1038/s41598-025-25428-z,2025,Scientific reports,98.0,not stated,no,0
+ham10000,41387901,10.1038/s41598-025-31816-2,2025,Scientific reports,98.8,not stated,no,0
+ham10000,41436610,10.1038/s41598-025-33597-0,2025,Scientific reports,,not stated,yes,0
+ham10000,41449289,10.1038/s41598-025-33767-0,2025,Scientific reports,,not stated,yes,0
+ham10000,41464245,10.3390/diagnostics15243245,2025,"Diagnostics (Basel, Switzerland)",99.62,not stated,no,0
+ham10000,41473432,10.3389/fonc.2025.1699960,2025,Frontiers in oncology,98.32,not stated,yes,0
+ham10000,41570053,10.1371/journal.pone.0340901,2026,PloS one,,not stated,no,0
+ham10000,41588030,10.1038/s41598-025-31220-w,2026,Scientific reports,99.27,not stated,no,0
+ham10000,41681756,10.3390/diagnostics16030440,2026,"Diagnostics (Basel, Switzerland)",97.32,not stated,yes,0
+ham10000,41681786,10.3390/diagnostics16030468,2026,"Diagnostics (Basel, Switzerland)",96.37,not stated,no,0
+ham10000,41736951,10.3389/fphys.2026.1717517,2026,Frontiers in physiology,97.9,not stated,no,0
+ham10000,41760723,10.1038/s41598-026-41360-2,2026,Scientific reports,98.62,not stated,yes,0
+ham10000,41788664,10.1177/20552076261430276,2026,Digital health,97.5,not stated,no,0
+ham10000,41803376,10.1038/s41598-026-43351-9,2026,Scientific reports,93.2,not stated,no,0
+ham10000,41805755,10.1371/journal.pone.0341227,2026,PloS one,91.52,not stated,no,0
+ham10000,41813831,10.1038/s41598-026-42711-9,2026,Scientific reports,91.25,not stated,no,0
+ham10000,41838507,10.1109/TPAMI.2026.3674484,2026,IEEE transactions on pattern analysis and machine intelligence,,not stated,no,0
+ham10000,41840007,10.1038/s41598-026-43376-0,2026,Scientific reports,98.0,not stated,no,0
+ham10000,41840099,10.1038/s41598-026-40522-6,2026,Scientific reports,99.3,not stated,no,0
+ham10000,41849365,10.1371/journal.pone.0344622,2026,PloS one,,not stated,no,0
+ham10000,41865087,10.1038/s41598-026-44545-x,2026,Scientific reports,91.5,not stated,no,0
+ham10000,41888268,10.1038/s41598-026-46011-0,2026,Scientific reports,94.8,not stated,no,0
+ham10000,41898231,10.3390/biomedicines14030583,2026,Biomedicines,95.1,not stated,no,0
+ham10000,41928825,10.1177/20552076261438923,2026,Digital health,95.02,patient-or-lesion,no,0
+ham10000,41942573,10.1038/s41598-026-45132-w,2026,Scientific reports,98.0,not stated,no,1
+ham10000,41955155,10.1109/JBHI.2026.3682634,2026,IEEE journal of biomedical and health informatics,,not stated,no,0
+ham10000,41991637,10.1038/s41598-026-48724-8,2026,Scientific reports,76.1,not stated,yes,0
+ham10000,41993046,10.1177/20552076261433750,2026,Digital health,93.96,not stated,no,0
+ham10000,41996360,10.1371/journal.pone.0331081,2026,PloS one,,not stated,no,0
+ham10000,42072534,10.3390/e28040409,2026,"Entropy (Basel, Switzerland)",,not stated,no,0
+ham10000,42118515,10.1007/s10278-026-01999-9,2026,Journal of imaging informatics in medicine,98.62,not stated,no,0
+ham10000,42131690,10.3389/frai.2026.1808770,2026,Frontiers in artificial intelligence,94.82,not stated,no,0
+ham10000,42137020,10.3389/frai.2026.1786571,2026,Frontiers in artificial intelligence,95.66,not stated,no,0
+ham10000,42194321,10.3390/bioengineering13050564,2026,"Bioengineering (Basel, Switzerland)",91.8,not stated,no,0
+ham10000,42222395,10.3389/fonc.2026.1782150,2026,Frontiers in oncology,,not stated,no,0
+ham10000,42272709,10.1177/20552076261458948,2026,Digital health,91.43,not stated,no,0
+ham10000,42275844,10.1016/j.cmpb.2026.109478,2026,Computer methods and programs in biomedicine,,not stated,yes,0
+ham10000,42317383,10.1177/20552076261462026,2026,Digital health,94.44,not stated,no,0
+ham10000,42344491,10.3389/fmed.2026.1834696,2026,Frontiers in medicine,,not stated,no,0
+ham10000,42348575,10.1371/journal.pone.0351318,2026,PloS one,,not stated,no,0
+ham10000,42351921,10.3390/bioengineering13060677,2026,"Bioengineering (Basel, Switzerland)",90.88,not stated,no,0
+ham10000,42369002,10.3389/frai.2026.1818852,2026,Frontiers in artificial intelligence,90.49,not stated,no,0
+ham10000,42371851,10.3791/71472,2026,Journal of visualized experiments : JoVE,96.0,not stated,no,0
+ham10000,42406199,10.1186/s42492-026-00223-3,2026,"Visual computing for industry, biomedicine, and art",95.0,not stated,no,0
+ham10000,42472688,10.1080/15569527.2026.2702002,2026,Cutaneous and ocular toxicology,99.05,not stated,no,0
+ham10000,42506861,10.3390/tomography12070096,2026,"Tomography (Ann Arbor, Mich.)",68.88,not stated,no,0
+ham10000,42546602,10.1016/j.artmed.2026.103499,2026,Artificial intelligence in medicine,85.66,not stated,no,0
+ham10000,42590505,10.3390/s26154728,2026,"Sensors (Basel, Switzerland)",92.78,not stated,no,0
+ham10000,42591190,10.3389/fmed.2026.1871689,2026,Frontiers in medicine,98.55,not stated,no,0
+ham10000,42599944,10.1371/journal.pone.0355613,2026,PloS one,98.59,not stated,no,0
+ham10000,42645938,10.3390/jimaging12080339,2026,Journal of imaging,,not stated,yes,0
+ham10000,42651038,10.3390/diagnostics16162637,2026,"Diagnostics (Basel, Switzerland)",96.1,not stated,no,0
+ham10000,42656116,10.7507/1001-5515.202604067,2026,Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi,95.84,not stated,no,0
+ham10000,42661729,10.3389/fmed.2026.1864593,2026,Frontiers in medicine,98.37,not stated,no,0
+ham10000,42683169,10.3389/frai.2026.1867177,2026,Frontiers in artificial intelligence,92.42,not stated,no,0
+ham10000,42694087,10.3389/fmed.2026.1915861,2026,Frontiers in medicine,,not stated,yes,0
+ham10000,42741410,10.3389/frai.2026.1849571,2026,Frontiers in artificial intelligence,79.5,patient-or-lesion,no,0
+ham10000,42756160,10.3389/fpubh.2026.1847649,2026,Frontiers in public health,96.37,not stated,no,0
+ham10000,42783861,10.3390/jimaging12090437,2026,Journal of imaging,,not stated,no,0
+ham10000,42791855,10.3390/bioengineering13090983,2026,"Bioengineering (Basel, Switzerland)",,not stated,no,0
+ham10000,42791861,10.3390/bioengineering13090989,2026,"Bioengineering (Basel, Switzerland)",94.01,not stated,no,0
+ham10000,42876752,10.3389/frai.2026.1886221,2026,Frontiers in artificial intelligence,,not stated,no,0
+ham10000,42881884,10.3390/jcm15197422,2026,Journal of clinical medicine,,patient-or-lesion,yes,0
+ham10000,42923195,10.3389/fdgth.2026.1947161,2026,Frontiers in digital health,,not stated,no,0
+ham10000,42933066,10.1016/j.compbiolchem.2026.109393,2027,Computational biology and chemistry,98.95,image,no,1
+ham10000,43014193,10.1016/j.compbiolchem.2026.109553,2027,Computational biology and chemistry,92.11,not stated,no,0
+ham10000,43087977,10.3390/bioengineering13111252,2026,"Bioengineering (Basel, Switzerland)",94.0,patient-or-lesion,no,0
+ham10000,43118462,10.5826/dpc.16S1a7739,2026,Dermatology practical & conceptual,85.76,patient-or-lesion,no,0
+ham10000,43122451,10.1177/09287329261513962,2026,Technology and health care : official journal of the European Society for Engineering and Medicine,88.1,not stated,yes,0
+ham10000,43162779,10.3389/fmed.2026.1970213,2026,Frontiers in medicine,93.55,not stated,no,0
+ham10000,43174308,10.3390/diagnostics16233912,2026,"Diagnostics (Basel, Switzerland)",,patient-or-lesion,yes,0
+ham10000,43174556,10.3390/diagnostics16234161,2026,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+kermany_pneumonia,32575475,10.3390/diagnostics10060417,2020,"Diagnostics (Basel, Switzerland)",98.43,not stated,no,0
+kermany_pneumonia,32604701,10.3233/SHTI200594,2020,Studies in health technology and informatics,96.6,not stated,no,0
+kermany_pneumonia,33014032,10.1155/2020/8876798,2020,Computational intelligence and neuroscience,,image,no,0
+kermany_pneumonia,33564340,10.1007/s12559-020-09775-9,2021,Cognitive computation,,not stated,no,0
+kermany_pneumonia,33589854,10.1016/j.chaos.2021.110749,2021,"Chaos, solitons, and fractals",,not stated,yes,0
+kermany_pneumonia,33809665,10.3390/ijerph18063056,2021,International journal of environmental research and public health,99.0,not stated,no,1
+kermany_pneumonia,34127892,10.1007/s00521-021-06171-8,2023,Neural computing & applications,98.4,not stated,no,1
+kermany_pneumonia,34177037,10.1111/exsy.12705,2021,Expert systems,98.73,image,no,0
+kermany_pneumonia,34229144,10.1016/j.compbiomed.2021.104585,2021,Computers in biology and medicine,99.02,not stated,yes,1
+kermany_pneumonia,34305327,10.1007/s00530-021-00824-3,2022,Multimedia systems,,not stated,no,0
+kermany_pneumonia,34365278,10.1016/j.compbiomed.2021.104729,2021,Computers in biology and medicine,96.8,not stated,no,1
+kermany_pneumonia,34492046,10.1371/journal.pone.0256630,2021,PloS one,98.81,not stated,no,0
+kermany_pneumonia,34648114,10.1007/s10140-021-01954-x,2022,Emergency radiology,,not stated,yes,0
+kermany_pneumonia,34658656,10.1007/s11042-021-11409-7,2022,Multimedia tools and applications,93.75,not stated,no,1
+kermany_pneumonia,34812381,10.1109/ACCESS.2021.3061058,2021,"IEEE access : practical innovations, open solutions",99.26,not stated,no,0
+kermany_pneumonia,34975283,10.1007/s11042-021-11807-x,2022,Multimedia tools and applications,94.23,not stated,no,0
+kermany_pneumonia,35221779,10.1007/s11042-022-12547-2,2022,Multimedia tools and applications,97.0,not stated,no,1
+kermany_pneumonia,35493416,10.1007/s11042-022-13071-z,2022,Multimedia tools and applications,97.78,not stated,no,1
+kermany_pneumonia,36104401,10.1038/s41598-022-18463-7,2022,Scientific reports,,not stated,no,0
+kermany_pneumonia,36185320,10.1007/s11042-022-13826-8,2023,Multimedia tools and applications,,not stated,no,0
+kermany_pneumonia,36249091,10.1002/ima.22812,2022,International journal of imaging systems and technology,99.1,not stated,no,1
+kermany_pneumonia,36274315,10.1016/j.radi.2022.09.011,2023,"Radiography (London, England : 1995)",90.2,not stated,no,0
+kermany_pneumonia,37035428,10.1148/ryai.220062,2023,Radiology. Artificial intelligence,,not stated,yes,0
+kermany_pneumonia,37074075,10.1089/big.2022.0261,2025,Big data,92.4,not stated,no,0
+kermany_pneumonia,37270553,10.1038/s41598-023-35922-x,2023,Scientific reports,94.53,not stated,no,1
+kermany_pneumonia,37297701,10.3390/healthcare11111561,2023,"Healthcare (Basel, Switzerland)",94.23,not stated,no,0
+kermany_pneumonia,37568925,10.3390/diagnostics13152562,2023,"Diagnostics (Basel, Switzerland)",98.72,not stated,no,1
+kermany_pneumonia,37704545,10.1016/j.cmpb.2023.107765,2023,Computer methods and programs in biomedicine,,not stated,no,0
+kermany_pneumonia,38020497,10.5114/pjr.2023.132533,2023,Polish journal of radiology,87.0,not stated,no,0
+kermany_pneumonia,38291130,10.1038/s41598-024-52703-2,2024,Scientific reports,97.61,not stated,no,1
+kermany_pneumonia,38812845,10.1177/20552076241257045,2024,Digital health,87.9,not stated,no,1
+kermany_pneumonia,39184667,10.7759/cureus.65444,2024,Cureus,,not stated,no,0
+kermany_pneumonia,39682662,10.3390/diagnostics14232754,2024,"Diagnostics (Basel, Switzerland)",96.18,not stated,no,1
+kermany_pneumonia,39806960,10.2174/0115734056326685250101113959,2025,Current medical imaging,98.72,not stated,no,0
+kermany_pneumonia,39852335,10.3390/jimaging11010022,2025,Journal of imaging,97.27,not stated,no,0
+kermany_pneumonia,40599379,10.1155/pm/6614016,2025,Pulmonary medicine,97.24,not stated,no,1
+kermany_pneumonia,40648233,10.3390/s25133976,2025,"Sensors (Basel, Switzerland)",98.7,not stated,no,0
+kermany_pneumonia,40651288,10.1016/j.jmir.2025.102023,2025,Journal of medical imaging and radiation sciences,86.0,image,no,0
+kermany_pneumonia,40870892,10.3390/diagnostics15162041,2025,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+kermany_pneumonia,41249420,10.1038/s41598-025-24180-8,2025,Scientific reports,83.17,not stated,no,0
+kermany_pneumonia,41327768,10.2174/0115734056392646251021111437,2026,Current medical imaging,,not stated,no,0
+kermany_pneumonia,41374610,10.3390/s25237233,2025,"Sensors (Basel, Switzerland)",93.75,not stated,no,0
+kermany_pneumonia,41601813,10.3389/fmed.2025.1713587,2025,Frontiers in medicine,91.0,image,no,0
+kermany_pneumonia,42116090,10.1186/s13104-026-07793-8,2026,BMC research notes,,not stated,yes,0
+kermany_pneumonia,42587636,10.3390/diagnostics16152399,2026,"Diagnostics (Basel, Switzerland)",96.96,not stated,no,0
+kermany_pneumonia,43208756,10.7759/cureus.119832,2026,Cureus,,patient-or-lesion,yes,0
+lc25000_histology,34441419,10.3390/diagnostics11081485,2021,"Diagnostics (Basel, Switzerland)",99.58,not stated,no,0
+lc25000_histology,35320093,10.1109/TMI.2022.3161787,2022,IEEE transactions on medical imaging,,not stated,no,0
+lc25000_histology,35670909,10.1007/s13246-022-01139-x,2022,Physical and engineering sciences in medicine,99.0,not stated,no,0
+lc25000_histology,35671654,10.1016/j.compbiomed.2022.105680,2022,Computers in biology and medicine,100.0,not stated,no,0
+lc25000_histology,35780594,10.1016/j.media.2022.102521,2022,Medical image analysis,,not stated,no,0
+lc25000_histology,36127531,10.1007/s10278-022-00701-z,2023,Journal of digital imaging,,not stated,no,0
+lc25000_histology,36358598,10.3390/cancers14215181,2022,Cancers,,not stated,no,0
+lc25000_histology,36827788,10.1016/j.compbiomed.2023.106690,2023,Computers in biology and medicine,,not stated,no,0
+lc25000_histology,36978774,10.3390/bioengineering10030383,2023,"Bioengineering (Basel, Switzerland)",99.64,not stated,no,0
+lc25000_histology,37174985,10.3390/diagnostics13091594,2023,"Diagnostics (Basel, Switzerland)",99.97,not stated,no,0
+lc25000_histology,37568831,10.3390/diagnostics13152469,2023,"Diagnostics (Basel, Switzerland)",99.6,not stated,no,0
+lc25000_histology,37750465,10.1002/jemt.24426,2024,Microscopy research and technique,99.8,not stated,no,0
+lc25000_histology,37761306,10.3390/diagnostics13182939,2023,"Diagnostics (Basel, Switzerland)",100.0,not stated,no,0
+lc25000_histology,37843998,10.1109/TNNLS.2023.3303395,2025,IEEE transactions on neural networks and learning systems,,not stated,no,0
+lc25000_histology,37876944,10.1155/2023/7282944,2023,Computational intelligence and neuroscience,97.0,not stated,no,0
+lc25000_histology,38091162,10.1007/s11517-023-02984-y,2024,Medical & biological engineering & computing,100.0,not stated,no,0
+lc25000_histology,38587946,10.1109/JBHI.2024.3386197,2024,IEEE journal of biomedical and health informatics,85.2,not stated,no,1
+lc25000_histology,38742084,10.1016/j.heliyon.2024.e30625,2024,Heliyon,99.96,not stated,no,0
+lc25000_histology,38899016,10.1109/OJEMB.2023.3305190,2024,IEEE open journal of engineering in medicine and biology,98.9,not stated,no,0
+lc25000_histology,39156985,10.1177/11795972241271569,2024,Biomedical engineering and computational biology,100.0,not stated,no,0
+lc25000_histology,39451599,10.3390/diagnostics14202274,2024,"Diagnostics (Basel, Switzerland)",99.94,not stated,no,0
+lc25000_histology,39452059,10.3390/arm92050037,2024,Advances in respiratory medicine,100.0,not stated,no,0
+lc25000_histology,39594746,10.3390/cancers16223791,2024,Cancers,94.8,not stated,no,0
+lc25000_histology,39594834,10.3390/cancers16223879,2024,Cancers,100.0,not stated,no,0
+lc25000_histology,39632623,10.1177/15330338241301297,2024,Technology in cancer research & treatment,99.38,not stated,no,0
+lc25000_histology,39637456,10.1016/j.compbiomed.2024.109494,2025,Computers in biology and medicine,100.0,not stated,no,0
+lc25000_histology,39922836,10.1038/s41598-025-86362-8,2025,Scientific reports,99.75,not stated,no,0
+lc25000_histology,40445896,10.1371/journal.pone.0322488,2025,PloS one,99.62,not stated,no,0
+lc25000_histology,40567713,10.7717/peerj-cs.2903,2025,PeerJ. Computer science,99.78,not stated,no,0
+lc25000_histology,40918447,10.3389/fbioe.2025.1593534,2025,Frontiers in bioengineering and biotechnology,99.8,not stated,no,0
+lc25000_histology,41022020,10.1016/j.neunet.2025.108117,2026,Neural networks : the official journal of the International Neural Network Society,99.98,not stated,no,0
+lc25000_histology,41023120,10.1038/s41598-025-18145-0,2025,Scientific reports,96.87,not stated,no,0
+lc25000_histology,41086070,10.1109/JBHI.2025.3620963,2025,IEEE journal of biomedical and health informatics,98.76,not stated,no,0
+lc25000_histology,41240487,10.1016/j.compmedimag.2025.102669,2025,Computerized medical imaging and graphics : the official journal of the Computerized Medical Imaging Society,100.0,not stated,no,0
+lc25000_histology,41258424,10.1038/s41598-025-24734-w,2025,Scientific reports,99.87,not stated,yes,0
+lc25000_histology,41380177,10.1088/2057-1976/ae2b74,2026,Biomedical physics & engineering express,99.43,not stated,no,0
+lc25000_histology,41411808,10.1016/j.compbiomed.2025.111392,2026,Computers in biology and medicine,96.4,not stated,no,0
+lc25000_histology,41421723,10.1016/j.humpath.2025.106020,2026,Human pathology,100.0,not stated,no,0
+lc25000_histology,41432706,10.1002/cnr2.70439,2025,"Cancer reports (Hoboken, N.J.)",98.0,not stated,no,0
+lc25000_histology,41440588,10.3390/jimaging11120448,2025,Journal of imaging,99.88,not stated,no,0
+lc25000_histology,41511077,10.1002/jemt.70115,2026,Microscopy research and technique,98.02,not stated,no,0
+lc25000_histology,41515585,10.3390/diagnostics16010084,2025,"Diagnostics (Basel, Switzerland)",,not stated,no,0
+lc25000_histology,41764810,10.1016/j.prp.2026.156418,2026,"Pathology, research and practice",98.52,not stated,no,0
+lc25000_histology,42044137,10.1371/journal.pone.0348194,2026,PloS one,,not stated,no,0
+lc25000_histology,42064379,10.1177/20552076261444271,2026,Digital health,,not stated,no,0
+lc25000_histology,42121960,10.3390/diagnostics16091256,2026,"Diagnostics (Basel, Switzerland)",98.14,not stated,no,0
+lc25000_histology,42407139,10.1016/j.patol.2026.100885,2026,Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia,,not stated,no,0
+lc25000_histology,42409885,10.1038/s41598-026-57772-z,2026,Scientific reports,98.59,not stated,no,0
+lc25000_histology,42414443,10.1038/s41598-026-60548-0,2026,Scientific reports,96.44,not stated,no,0
+lc25000_histology,42426160,10.1038/s41598-026-61431-8,2026,Scientific reports,98.3,not stated,yes,0
+lc25000_histology,42443364,10.1038/s41598-026-62090-5,2026,Scientific reports,97.5,not stated,no,0
+lc25000_histology,42645967,10.3390/jimaging12080368,2026,Journal of imaging,94.1,not stated,no,0
+lc25000_histology,42798881,10.3389/fonc.2026.1907746,2026,Frontiers in oncology,94.04,not stated,no,0
+lc25000_histology,42832554,10.1371/journal.pone.0359302,2026,PloS one,99.86,image,no,0
+lc25000_histology,42839941,10.3389/fonc.2026.1862407,2026,Frontiers in oncology,,not stated,yes,0
+lc25000_histology,42870164,10.1007/s10278-026-02388-y,2026,Journal of imaging informatics in medicine,99.964,not stated,no,0
+lc25000_histology,43174559,10.3390/diagnostics16234165,2026,"Diagnostics (Basel, Switzerland)",,patient-or-lesion,yes,0
+malaria_cells,35800239,10.1155/2022/9171343,2022,Contrast media & molecular imaging,98.34,not stated,no,0
+malaria_cells,35961802,10.1016/j.compbiomed.2022.105635,2022,Computers in biology and medicine,99.9,not stated,no,0
+malaria_cells,36766640,10.3390/diagnostics13030534,2023,"Diagnostics (Basel, Switzerland)",97.06,not stated,no,0
+malaria_cells,38868293,10.7759/cureus.60224,2024,Cureus,,not stated,no,0
+malaria_cells,39682645,10.3390/diagnostics14232738,2024,"Diagnostics (Basel, Switzerland)",97.68,not stated,no,0
+malaria_cells,40465684,10.1371/journal.pone.0313734,2025,PloS one,98.1,not stated,no,0
+malaria_cells,41120358,10.1038/s41598-025-20402-1,2025,Scientific reports,97.95,not stated,no,0
+malaria_cells,41718847,10.1007/s11517-026-03538-8,2026,Medical & biological engineering & computing,96.61,not stated,no,0
+malaria_cells,41892929,10.3390/jimaging12030127,2026,Journal of imaging,97.0,image,no,0
+malaria_cells,42505434,10.3390/bios16070358,2026,Biosensors,95.6,patient-or-lesion,no,0
+malaria_cells,42645802,10.3390/idr18040078,2026,Infectious disease reports,,not stated,no,0
+malaria_cells,42718591,10.3389/fmed.2026.1911275,2026,Frontiers in medicine,95.26,image,no,0
+malaria_cells,43088829,10.3390/diagnostics16223749,2026,"Diagnostics (Basel, Switzerland)",,not stated,yes,0

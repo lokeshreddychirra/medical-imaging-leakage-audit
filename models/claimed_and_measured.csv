@@ -1,0 +1,26 @@
+task,model,claimed_accuracy,claim_where,eval_set_as_stated,acc_leaked,n_leaked,acc_clean,n_clean,acc_external,n_external,acc_seen,n_seen,acc_kermany_child_in_external,n_kermany_child_in_external,claim_minus_measured
+brain_tumour_mri,gechim/cvt-13-brain-tumor-classifier,,none,none,98.6,1457.0,59.4,143.0,,,,,,,
+brain_tumour_mri,gechim/cvt-21-brain-tumor-classifier,,none,none,99.3,1457.0,59.4,143.0,,,,,,,
+brain_tumour_mri,prithivMLmods/BrainTumor-Classification-Mini,99.2,classification report,support 5712 = size of the Nickparvar training set,98.4,1457.0,53.1,143.0,,,,,,,46.1
+brain_tumour_mri,saketsarin/vit-base-patch16-224-in21k_brain_tumor_diagnosis,98.6,model-index,"imagefolder, split: train (held-out part of the training folder)",99.1,1457.0,46.9,143.0,,,,,,,51.7
+brain_tumour_mri,Devarshi/Brain_Tumor_Classification,96.5,model-index,"imagefolder, split: train",84.1,1457.0,42.0,143.0,,,,,,,54.5
+brain_tumour_mri,andrei-teodor/resnet-pretrained-brain-mri,52.3,card text,evaluation set (not described),18.8,1457.0,26.6,143.0,,,,,,,25.7
+alzheimer_mri,rhlc/vit-msn-small-finetuned-alzheimers,99.7,model-index,"imagefolder, split: train",99.0,884.0,99.2,396.0,,,,,,,0.5
+alzheimer_mri,AhmadHakami/alzheimer-image-classification-google-vit-base-patch16,92.6,model-index,"imagefolder, split: train",97.4,884.0,98.0,396.0,,,,,,,-5.4
+alzheimer_mri,evanrsl/resnet-Alzheimer,98.0,card text,evaluation set,99.1,884.0,98.0,396.0,,,,,,,0.0
+alzheimer_mri,dhritic9/vit-base-brain-mri-dementia-detection,97.9,card text,evaluation set (not described),98.5,884.0,96.5,396.0,,,,,,,1.4
+alzheimer_mri,dewifaj/alzheimer_mri_classification,87.7,card text,evaluation set (not described),92.2,884.0,90.4,396.0,,,,,,,-2.7
+alzheimer_mri,prithivMLmods/Alzheimer-Stage-Classifier,93.1,classification report,support 33984 (augmented dataset),89.4,884.0,89.1,396.0,,,,,,,4.0
+pneumonia_cxr,lxyuan/vit-xray-pneumonia-classification,97.4,model-index,"chest-xray-classification, split: validation",,,97.3,624.0,76.3,1394.0,,,100.0,106.0,21.1
+pneumonia_cxr,nickmuchi/vit-finetuned-chest-xray-pneumonia,95.5,card text,evaluation set,,,95.4,624.0,80.4,1394.0,,,100.0,106.0,15.1
+pneumonia_cxr,Bastik22/pneumonia3,50.0,AutoTrain metrics,AutoTrain validation,,,78.2,624.0,53.9,1394.0,,,67.9,106.0,-3.9
+pneumonia_cxr,therayelab/pneumoniamnist-resnet18,95.4,card text,not stated,,,75.0,624.0,69.1,1394.0,,,67.0,106.0,26.3
+pneumonia_cxr,Bastik22/pneumonia,74.3,AutoTrain metrics,AutoTrain validation,,,62.5,624.0,53.8,1394.0,,,0.0,106.0,20.5
+skin_lesion,oscar2525mv/melanoma-isic2019-multiclass,88.8,card text,evaluation set,,,88.9,1508.0,,,94.8,1500.0,,,-0.1
+skin_lesion,iamhmh/autotrain-isic-classification,84.6,AutoTrain metrics,AutoTrain validation,,,87.0,1508.0,,,90.9,1500.0,,,-2.4
+skin_lesion,UnipaPolitoUnimore/vit-large-patch32-384-melanoma,82.7,model-index,"imagefolder, split: train",,,75.7,1294.0,,,77.0,1336.0,,,7.0
+skin_lesion,TriDat/swinv2-base-patch4-window12-192-22k-finetuned-lora-ISIC-2019,91.6,card text,evaluation set,,,70.0,1508.0,,,75.9,1500.0,,,21.6
+skin_lesion,Anwarkh1/Skin_Cancer-Image_Classification,97.0,card text (epoch 5 val),validation (split not described),,,68.4,1508.0,,,83.3,1500.0,,,28.6
+skin_lesion,ALM-AHME/convnextv2-large-1k-224-finetuned-Lesion-Classification-HAM10000-AH-60-20-20,98.7,model-index,"imagefolder 'Augmented-Final', split: train",,,66.2,1508.0,,,71.1,1500.0,,,32.5
+malaria_cells,Sadou/malaria-detector-dinov2-tanzania,99.4,card text,test set,,,,,49.6,3000.0,,,,,49.8
+malaria_cells,ngohjuniormbah/plasmovision-malaria-ai,,none,none,,,,,,,99.1,3000.0,,,

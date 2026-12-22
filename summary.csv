@@ -1,0 +1,11 @@
+dataset,images,clean_groups,largest_group,images_in_multi_image_groups_pct,official_test_images,official_test_leaked_pct,clean_test_fold0_images,source,licence
+brain_nickparvar_kaggle,7200,871,683,94.7,1600,91.1,1747,Kaggle masoudnickparvar/brain-tumor-mri-dataset,CC BY 4.0
+brain_figshare_cheng,3064,206,225,99.8,0,,651,"figshare, Cheng et al. brain tumour dataset",CC BY 4.0
+alzheimer_kaggle_hf,6400,3028,58,71.8,1280,69.1,1280,Hugging Face Falah/Alzheimer_MRI (copy of the Kaggle 4-class Alzheimer MRI slices),Apache-2.0 (per dataset card)
+kermany_pneumonia,5856,3287,30,63.7,624,0.0,1172,Kaggle paultimothymooney/chest-xray-pneumonia (Kermany et al. 2018),Kaggle lists 'other'; original Mendeley Data release CC BY 4.0
+covid_radiography,21165,20923,7,2.0,0,,4233,Kaggle tawsifurrahman/covid19-radiography-database,Kaggle lists 'copyright-authors'
+ham10000,11526,8683,6,43.7,1511,0.2,2003,Harvard Dataverse HAM10000 and ISIC 2018 Task 3 test,CC BY-NC 4.0
+aptos_dr224,3662,3518,4,7.7,0,,732,Kaggle sovitrath/diabetic-retinopathy-224x224-gaussian-filtered (from APTOS 2019),Kaggle lists CC0-1.0; APTOS 2019 competition rules apply to the source images
+busi_ultrasound,780,624,4,36.5,0,,156,Kaggle aryashah2k/breast-ultrasound-images-dataset (Al-Dhabyani et al. 2020),Kaggle lists CC0-1.0
+lc25000_histology,25000,1215,136,100.0,0,,5001,Kaggle andrewmvd/lung-and-colon-cancer-histopathological-images (Borkowski et al. 2019),Kaggle lists CC BY-SA 4.0
+malaria_nlm,27558,196,720,100.0,0,,5466,"NIH National Library of Medicine, malaria cell images (data.lhncbc.nlm.nih.gov)",Public NLM data

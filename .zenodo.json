@@ -1,0 +1,28 @@
+{
+  "title": "Clean splits and a leakage checker for ten public medical imaging datasets",
+  "upload_type": "dataset",
+  "description": "<p>Leak-free group-level splits for ten public medical imaging datasets, lists of images reused across datasets, a script that checks any train/test split for copied, mirrored and near-identical images, the literature extraction and public-model results, and all analysis code. The archive accompanies the manuscript \"The 99% problem: leaked test images, disputed labels and unchecked public models in ten medical imaging datasets\" (in preparation). No images are included; the README lists the original sources and their licences. Data files are released under CC BY 4.0 and code under the MIT licence.</p>",
+  "creators": [
+    {
+      "name": "Chirra, Lokesh Reddy",
+      "orcid": "0009-0000-7633-761X",
+      "affiliation": "Independent Researcher, Peachtree City, Georgia, USA"
+    },
+    {
+      "name": "Maddika, Srikanth Reddy",
+      "orcid": "0009-0009-1904-762X",
+      "affiliation": "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
+    }
+  ],
+  "keywords": [
+    "data leakage",
+    "medical imaging",
+    "deep learning",
+    "benchmark datasets",
+    "reproducibility",
+    "near-duplicate images",
+    "train/test split"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
