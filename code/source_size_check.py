@@ -5,7 +5,7 @@ class have another size in training and test, and the accuracy of the working Hu
 by class, link status and size, with what they predict for the odd-sized gliomas.
 Output: results/finetune/source_size_counts.csv, source_size_accuracy.csv, source_size_summary.csv,
 source_size_by_rule.csv,
-figures/fig6_brain_source.png/.pdf
+figures/fig7_brain_source.png/.pdf
 Run: python -I -X utf8 code/source_size_check.py
 """
 from pathlib import Path
@@ -40,7 +40,7 @@ print(d.pivot_table(index=["true", "linked", "size512"], columns="model", values
       .assign(n=d.groupby(["true", "linked", "size512"]).n.first()).to_string())
 print("predictions for the 76 odd-sized test gliomas\n", pd.concat(odd, axis=1).fillna(0).astype(int).to_string())
 
-# Fig. 6: the same five networks on three groups of official test images
+# Fig. 7: the same five networks on three groups of official test images
 import matplotlib  # noqa: E402
 
 matplotlib.use("Agg")
@@ -97,8 +97,8 @@ fig.tight_layout(rect=(0, 0, 1, 0.93))
 h, lab = ax.get_legend_handles_labels()
 fig.legend(h, lab, loc="upper center", ncol=3, frameon=False, fontsize=7, handletextpad=0.3, columnspacing=1.6)
 for e in ("png", "pdf"):
-    fig.savefig(ROOT / "figures" / f"fig6_brain_source.{e}", dpi=300, bbox_inches="tight")
-print("wrote fig6_brain_source")
+    fig.savefig(ROOT / "figures" / f"fig7_brain_source.{e}", dpi=300, bbox_inches="tight")
+print("wrote fig7_brain_source")
 
 # the same split under the other grouping rules (groups written by code/sensitivity.py)
 rows = []

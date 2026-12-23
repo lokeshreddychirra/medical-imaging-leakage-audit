@@ -47,7 +47,7 @@ has(f"we traced {P['traced_images']:,} of its {P['tumour_images']:,} tumour imag
 has(f"identical perceptual hashes alone found only {P['traced_by_identical_hash']:,} of them. Of the {P['official_test_traced']} traced images in the official test split, {P['official_test_traced_patient_in_train']} had")
 has(f"{P['tumour_images'] - P['traced_images']} of the {P['tumour_images']:,} tumour images and all {P['no_tumour_images']:,} images without tumour could not be traced")
 pl = P["official_test_linked_by_picture"]
-has(f"In the Kaggle brain tumour MRI set, {100 * m[te].linked.mean():.1f}% of the {int(te.sum()):,} official test images had a copy or a same-patient image in the official training set ({pl:,} of them, {100 * pl / te.sum():.0f}%, by picture links alone)")
+has(f"In the Kaggle brain tumour MRI set, {100 * m[te].linked.mean():.1f}% of the {int(te.sum()):,} official test images had a copy or a same-patient image in the official training set ({pl:,} of them, {100 * pl / te.sum():.0f}%, by picture links alone;")
 has(f"reproduces the {100 * m[te].linked.mean():.1f}% leaked share")
 assert abs(ph / m[te].linked.sum() - .25) < .01  # "a quarter of the leaked brain tumour test images"
 w = pd.read_csv(TAB / "table2_retest_wide.csv").set_index(["dataset", "model"])

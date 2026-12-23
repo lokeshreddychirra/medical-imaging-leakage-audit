@@ -3,8 +3,9 @@
 Fig 1  study design (fig_design)
 Fig 2  literature: reported test accuracy (fig1; corrected extraction, code/literature_data.py)
 Fig 3  leak share: test images whose leakage group also has training images, random split (fig2)
-Fig 4  random vs clean split accuracy per dataset, 1-NN and linear classifier (fig3)
-Fig 5  Hugging Face models: claimed vs measured accuracy (fig4)
+Fig 5  random vs clean split accuracy per dataset, 1-NN and linear classifier (fig3)
+Fig 6  Hugging Face models: claimed vs measured accuracy (fig4)
+Fig 4 (example image pairs) is drawn by code/example_pairs.py and Fig 7 by code/source_size_check.py.
 Run: python -I -X utf8 code/make_figures.py
 """
 import sys
@@ -148,7 +149,7 @@ def fig3(r):
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, loc="upper center", ncol=2, frameon=False, fontsize=7, bbox_to_anchor=(0.55, 1.06))
     fig.tight_layout()
-    save(fig, "fig4_random_vs_clean")
+    save(fig, "fig5_random_vs_clean")
 
 
 def fig4():
@@ -198,7 +199,7 @@ def fig4():
     fig.legend([handles[k] for k in keys if k in handles], [k for k in keys if k in handles], loc="upper center", ncol=2,
                frameon=False, fontsize=7, bbox_to_anchor=(0.5, 1.0))
     fig.tight_layout(rect=(0, 0, 1, 0.95))
-    save(fig, "fig5_hf_claimed_vs_measured")
+    save(fig, "fig6_hf_claimed_vs_measured")
 
 
 def fig_design():
@@ -236,13 +237,13 @@ def fig_design():
                                          "test accuracy, split level and external testing read from abstracts by a language model",
                                          "errors corrected against the abstracts"], "Fig. 2"),
              ("2  Leak audit", ["links: identical files, identical or mirrored perceptual hashes, DINOv2 near-copies, same patient",
-                                "linked images form clean groups"], "Table 1, Fig. 3"),
+                                "linked images form clean groups"], "Table 1, Figs. 3 and 4"),
              ("3  Retest", ["random image-level split vs clean group-level split vs official split",
                             "1-NN and linear classifier on frozen features, five seeds",
-                            "end-to-end trained network on the two brain MRI sets"], "Table 2, Fig. 4, Table S3"),
+                            "end-to-end trained network on the two brain MRI sets"], "Table 2, Fig. 5, Table S3"),
              ("4  Public models", ["298 Hugging Face candidates: model card audit",
                                    "26 most downloaded run on official test images, split into leaked and clean by the groups from part 2, and on external images"],
-              "Table 3, Figs. 5 and 6")]
+              "Table 3, Figs. 6 and 7")]
     for x, (t, b, r) in zip(xs, parts):
         box(x, y, bw, h, t, b, r)
     for x in xs[1:]:
